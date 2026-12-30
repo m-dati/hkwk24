@@ -1,0 +1,2401 @@
+
+
+Welcome to SUSE Linux Enterprise Server 15 SP7  (x86_64) - Kernel 6.4.0-150700.53.90-default (hvc0).
+
+eth0: 10.0.2.15 fec0::3eeb:eb7a:9162:bc23
+
+
+install login: 
+install login: root
+Password: 
+Last login: Fri Dec  4 20:47:06 on tty6
+[1minstall:~ #[m(B export PAGER=cat TERM=dumb; stty cols 2048; exec $SHELL
+install:~ # PS1="# "
+# unset PROMPT_COMMAND
+# _OANM=1; export TERM=dumb; echo Gi8yV-$?-
+Gi8yV-0-
+# _OANM=1; echo Logged into $(tty); echo 1XrKo-$?-
+Logged into /dev/hvc0
+1XrKo-0-
+# 
+# ~.
+bash: ~.: command not found
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; dmesg -n emerg; echo Q~1BP-$?-
+Q~1BP-0-
+# _OANM=1; test -f ~/.ssh/id_ed25519; echo _~yWG-$?-
+_~yWG-1-
+# _OANM=1; SSH_DIR=`dirname ~/.ssh/id_ed25519`; mkdir -p $SSH_DIR; echo Fb9ih-$?-
+Fb9ih-0-
+# _OANM=1; ssh-keygen -t ed25519 -q -N "" -C "" -f ~/.ssh/id_ed25519; echo Lcf6z-$?-
+Lcf6z-0-
+# _OANM=1; curl http://10.0.2.2:20143/bD5RtbGvHqWbKsji/data/publiccloud/ssh_config -o ~/.ssh/config; echo 4ccB2-$?-
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    239 100    239   0      0  28114      0                              0100    239 100    239   0      0  24034      0                              0100    239 100    239   0      0  21360      0                              0
+4ccB2-0-
+# _OANM=1; sed -E 's/%SSH_KEY%/~\/.ssh\/id_ed25519/' -i ~/.ssh/config; echo 3w0jI-$?-
+3w0jI-0-
+# _OANM=1; export AWS_DEFAULT_REGION="eu-west-1"; echo 3ofYs-$?-
+3ofYs-0-
+# _OANM=1; set -a; echo edQYM-$?-
+edQYM-0-
+# read -sp 'AWS_ACCESS_KEY_ID: ' AWS_ACCESS_KEY_ID
+AWS_ACCESS_KEY_ID: # _OANM=1; set +a; echo l79uh-$?-
+l79uh-0-
+# _OANM=1; set -a; echo edQYM-$?-
+edQYM-0-
+# read -sp 'AWS_SECRET_ACCESS_KEY: ' AWS_SECRET_ACCESS_KEY
+AWS_SECRET_ACCESS_KEY: # _OANM=1; set +a; echo l79uh-$?-
+l79uh-0-
+# _OANM=1; mkdir -p ~/.aws; echo 3s3sa-$?-
+3s3sa-0-
+# _OANM=1; printf "[default]\naws_access_key_id=$AWS_ACCESS_KEY_ID\naws_secret_access_key=$AWS_SECRET_ACCESS_KEY\nregion=$AWS_DEFAULT_REGION\n" > ~/.aws/credentials; echo K35mr-$?-
+K35mr-0-
+# _OANM=1; PILOT_DEBUG=1 bash -c 'time -p aws --help' &> aws-cli-debug.txt; echo ydTPG-$?-
+ydTPG-252-
+# cat > /tmp/scriptt~NV3.sh << 'EOT_t~NV3'; echo t~NV3-$?-
+> tail -n 3 aws-cli-debug.txt
+> EOT_t~NV3
+t~NV3-0-
+# _OANM=1; echo t~NV3; bash -oe pipefail /tmp/scriptt~NV3.sh ; echo SCRIPT_FINISHEDt~NV3-$?-
+t~NV3
+real 0.90
+user 0.56
+sys 0.06
+SCRIPT_FINISHEDt~NV3-0-
+# _OANM=1; curl --form upload=@aws-cli-debug.txt --form upname=prepare_instance-aws-cli-debug.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/aws-cli-debug.txt; echo 0PNgQ-$?-
+OK: prepare_instance-aws-cli-debug.txt
+0PNgQ-0-
+# _OANM=1; rpm -qi aws-cli-cmd; echo b7HVr-$?-
+package aws-cli-cmd is not installed
+b7HVr-1-
+# _OANM=1; export AWS_PAGER=""; echo EINx5-$?-
+EINx5-0-
+# cat > /tmp/scriptTiv8Y.sh << 'EOT_Tiv8Y'; echo Tiv8Y-$?-
+> aws --version
+> EOT_Tiv8Y
+Tiv8Y-0-
+# _OANM=1; echo Tiv8Y; bash -oe pipefail /tmp/scriptTiv8Y.sh ; echo SCRIPT_FINISHEDTiv8Y-$?-
+Tiv8Y
+aws-cli/2.31.36 Python/3.13.9 Linux/6.4.0-150700.53.90-default exe/x86_64.sles.15
+SCRIPT_FINISHEDTiv8Y-0-
+# cat > /tmp/scriptrrNUA.sh << 'EOT_rrNUA'; echo rrNUA-$?-
+> aws ec2 describe-images --dry-run
+> EOT_rrNUA
+rrNUA-0-
+# _OANM=1; echo rrNUA; bash -oe pipefail /tmp/scriptrrNUA.sh ; echo SCRIPT_FINISHEDrrNUA-$?-
+rrNUA
+
+An error occurred (DryRunOperation) when calling the DescribeImages operation: Request would have succeeded, but DryRun flag is set.
+SCRIPT_FINISHEDrrNUA-254-
+# cat > /tmp/scriptKTpHC.sh << 'EOT_KTpHC'; echo KTpHC-$?-
+> aws sts get-caller-identity | jq -r '.Account'
+> EOT_KTpHC
+KTpHC-0-
+# _OANM=1; echo KTpHC; bash -oe pipefail /tmp/scriptKTpHC.sh ; echo SCRIPT_FINISHEDKTpHC-$?-
+KTpHC
+138419567366
+SCRIPT_FINISHEDKTpHC-0-
+# cat > /tmp/scriptuXodD.sh << 'EOT_uXodD'; echo uXodD-$?-
+> aws sts get-caller-identity --query "Account" --output text
+> EOT_uXodD
+uXodD-0-
+# _OANM=1; echo uXodD; bash -oe pipefail /tmp/scriptuXodD.sh ; echo SCRIPT_FINISHEDuXodD-$?-
+uXodD
+138419567366
+SCRIPT_FINISHEDuXodD-0-
+# cat > /tmp/scriptzU66R.sh << 'EOT_zU66R'; echo zU66R-$?-
+> aws ec2 describe-images  --filters 'Name=name,Values=openqa-SLES-16.1-BYOS.x86_64-1.0.1-EC2-Build1.70.raw.xz' --owners '138419567366'
+> EOT_zU66R
+zU66R-0-
+# _OANM=1; echo zU66R; bash -oe pipefail /tmp/scriptzU66R.sh ; echo SCRIPT_FINISHEDzU66R-$?-
+zU66R
+{
+    "Images": [
+        {
+            "PlatformDetails": "Linux/UNIX",
+            "UsageOperation": "RunInstances",
+            "BlockDeviceMappings": [
+                {
+                    "Ebs": {
+                        "DeleteOnTermination": true,
+                        "SnapshotId": "snap-0bc8ce18e7ab9b39e",
+                        "VolumeSize": 10,
+                        "VolumeType": "gp2",
+                        "Encrypted": false
+                    },
+                    "DeviceName": "/dev/sda1"
+                }
+            ],
+            "Description": "OpenQA upload image",
+            "EnaSupport": true,
+            "Hypervisor": "xen",
+            "Name": "openqa-SLES-16.1-BYOS.x86_64-1.0.1-EC2-Build1.70.raw.xz",
+            "RootDeviceName": "/dev/sda1",
+            "RootDeviceType": "ebs",
+            "SriovNetSupport": "simple",
+            "VirtualizationType": "hvm",
+            "BootMode": "uefi-preferred",
+            "DeregistrationProtection": "disabled",
+            "FreeTierEligible": true,
+            "ImageId": "ami-0b1ac2e18494711be",
+            "ImageLocation": "138419567366/openqa-SLES-16.1-BYOS.x86_64-1.0.1-EC2-Build1.70.raw.xz",
+            "State": "available",
+            "OwnerId": "138419567366",
+            "CreationDate": "2026-12-24T20:37:15.000Z",
+            "Public": false,
+            "Architecture": "x86_64",
+            "ImageType": "machine"
+        }
+    ]
+}
+SCRIPT_FINISHEDzU66R-0-
+# _OANM=1; mkdir -p /root/terraform; echo RYvnb-$?-
+RYvnb-0-
+# _OANM=1; curl http://10.0.2.2:20143/bD5RtbGvHqWbKsji/data/publiccloud/terraform/ec2.tf -o /root/terraform/plan.tf; echo 8ZMuV-$?-
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100   3878 100   3878   0      0 455.3k      0                              0100   3878 100   3878   0      0 343.8k      0                              0100   3878 100   3878   0      0 291.4k      0                              0
+8ZMuV-0-
+# _OANM=1; cd /root/terraform; echo rwUaV-$?-
+rwUaV-0-
+# _OANM=1; timeout -k 5 180 env TF_LOG= tofu init -no-color > tf_init_output 2>&1; echo vml4C-$?-
+vml4C-0-
+# cat > /tmp/scripta9vUT.sh << 'EOT_a9vUT'; echo a9vUT-$?-
+> cat tf_init_output
+> EOT_a9vUT
+a9vUT-0-
+# _OANM=1; echo a9vUT; bash -oe pipefail /tmp/scripta9vUT.sh ; echo SCRIPT_FINISHEDa9vUT-$?-
+a9vUT
+
+Initializing the backend...
+
+Initializing provider plugins...
+- Finding hashicorp/aws versions matching "6.38.0"...
+- Finding hashicorp/random versions matching "3.7.2"...
+- Installing hashicorp/aws v6.38.0...
+- Installed hashicorp/aws v6.38.0 (signed, key ID 0C0AF313E5FD9F80)
+- Installing hashicorp/random v3.7.2...
+- Installed hashicorp/random v3.7.2 (signed, key ID 0C0AF313E5FD9F80)
+
+Providers are signed by their developers.
+If you'd like to know more about provider signing, you can read about it here:
+https://opentofu.org/docs/cli/plugins/signing/
+
+OpenTofu has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that OpenTofu can guarantee to make the same selections by default when
+you run "tofu init" in the future.
+
+OpenTofu has been successfully initialized!
+
+You may now begin working with OpenTofu. Try running "tofu plan" to see
+any changes that are required for your infrastructure. All OpenTofu commands
+should now work.
+
+If you ever set or change modules or backend configuration for OpenTofu,
+rerun this command to reinitialize your working directory. If you forget, other
+commands will detect it and remind you to do so if necessary.
+SCRIPT_FINISHEDa9vUT-0-
+# cat > /tmp/scriptGu4Ny.sh << 'EOT_Gu4Ny'; echo Gu4Ny-$?-
+> aws ec2 describe-instance-type-offerings --location-type availability-zone --filters Name=instance-type,Values=t3a.large --region 'eu-west-1' --query 'InstanceTypeOfferings[0].Location' --output 'text'
+> EOT_Gu4Ny
+Gu4Ny-0-
+# _OANM=1; echo Gu4Ny; bash -oe pipefail /tmp/scriptGu4Ny.sh ; echo SCRIPT_FINISHEDGu4Ny-$?-
+Gu4Ny
+eu-west-1c
+SCRIPT_FINISHEDGu4Ny-0-
+# cat > /tmp/scriptjjv7W.sh << 'EOT_jjv7W'; echo jjv7W-$?-
+> aws ec2 describe-security-groups --region 'eu-west-1' --filters 'Name=group-name,Values=tf-sg' --query 'SecurityGroups[0].GroupId' --output text
+> EOT_jjv7W
+jjv7W-0-
+# _OANM=1; echo jjv7W; bash -oe pipefail /tmp/scriptjjv7W.sh ; echo SCRIPT_FINISHEDjjv7W-$?-
+jjv7W
+sg-034e70c9830127739
+SCRIPT_FINISHEDjjv7W-0-
+# cat > /tmp/scriptPlvf3.sh << 'EOT_Plvf3'; echo Plvf3-$?-
+> aws ec2 describe-subnets --region 'eu-west-1' --filters 'Name=tag:Name,Values=tf-subnet' 'Name=availabilityZone,Values=eu-west-1c' --query 'Subnets[0].SubnetId' --output text
+> EOT_Plvf3
+Plvf3-0-
+# _OANM=1; echo Plvf3; bash -oe pipefail /tmp/scriptPlvf3.sh ; echo SCRIPT_FINISHEDPlvf3-$?-
+Plvf3
+subnet-054eb825a6d38f9d2
+SCRIPT_FINISHEDPlvf3-0-
+# _OANM=1; timeout -k 5 300 env TF_LOG= tofu plan -no-color -out myplan -var 'vpc_security_group_ids=sg-034e70c9830127739' -var 'instance_count=1' -var 'name=openqa-suse-de' -var 'tags={"custodian_ttl":"2026-12-24T23:19:57Z","openqa_ttl":7500,"openqa_var_job_id":26468058,"openqa_var_name":"26468058-sle-16.1-EC2-BYOS-x86_64-Build1046-publiccloud_extratests@ec2_t3a.large","openqa_var_server":"openqa.suse.de"}' -var 'subnet_id=subnet-054eb825a6d38f9d2' -var 'type=t3a.large' -var 'vm_create_timeout=1740s' -var 'ipv6_address_count=0' -var 'availability_zone=eu-west-1c' -var 'image_id=ami-0b1ac2e18494711be' -var 'region=eu-west-1' -var 'ssh_public_key=~/.ssh/id_ed25519.pub'  > tf_plan_output 2>&1; echo WKgBE-$?-
+WKgBE-0-
+# cat > /tmp/scriptLECRj.sh << 'EOT_LECRj'; echo LECRj-$?-
+> cat tf_plan_output
+> EOT_LECRj
+LECRj-0-
+# _OANM=1; echo LECRj; bash -oe pipefail /tmp/scriptLECRj.sh ; echo SCRIPT_FINISHEDLECRj-$?-
+LECRj
+data.aws_iam_instance_profile.ec2_cloudwatch: Reading...
+data.aws_iam_instance_profile.ec2_cloudwatch: Read complete after 1s [id=AIPASAOTS7MDL5NADIS2H]
+
+OpenTofu used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+OpenTofu will perform the following actions:
+
+  # aws_instance.openqa[0] will be created
+  + resource "aws_instance" "openqa" {
+      + ami                                  = "ami-0b1ac2e18494711be"
+      + arn                                  = (known after apply)
+      + associate_public_ip_address          = (known after apply)
+      + availability_zone                    = "eu-west-1c"
+      + disable_api_stop                     = (known after apply)
+      + disable_api_termination              = (known after apply)
+      + ebs_optimized                        = (known after apply)
+      + enable_primary_ipv6                  = (known after apply)
+      + force_destroy                        = false
+      + get_password_data                    = false
+      + host_id                              = (known after apply)
+      + host_resource_group_arn              = (known after apply)
+      + iam_instance_profile                 = "OpenQAEC2CloudWatchLogsRole"
+      + id                                   = (known after apply)
+      + instance_initiated_shutdown_behavior = (known after apply)
+      + instance_lifecycle                   = (known after apply)
+      + instance_state                       = (known after apply)
+      + instance_type                        = "t3a.large"
+      + ipv6_address_count                   = 0
+      + ipv6_addresses                       = (known after apply)
+      + key_name                             = (known after apply)
+      + monitoring                           = (known after apply)
+      + outpost_arn                          = (known after apply)
+      + password_data                        = (known after apply)
+      + placement_group                      = (known after apply)
+      + placement_group_id                   = (known after apply)
+      + placement_partition_number           = (known after apply)
+      + primary_network_interface_id         = (known after apply)
+      + private_dns                          = (known after apply)
+      + private_ip                           = (known after apply)
+      + public_dns                           = (known after apply)
+      + public_ip                            = (known after apply)
+      + region                               = "eu-west-1"
+      + secondary_private_ips                = (known after apply)
+      + security_groups                      = (known after apply)
+      + source_dest_check                    = true
+      + spot_instance_request_id             = (known after apply)
+      + subnet_id                            = "subnet-054eb825a6d38f9d2"
+      + tags                                 = (known after apply)
+      + tags_all                             = (known after apply)
+      + tenancy                              = (known after apply)
+      + user_data_base64                     = (known after apply)
+      + user_data_replace_on_change          = false
+      + vpc_security_group_ids               = [
+          + "sg-034e70c9830127739",
+        ]
+
+      + capacity_reservation_specification (known after apply)
+
+      + cpu_options (known after apply)
+
+      + ebs_block_device (known after apply)
+
+      + enclave_options {
+          + enabled = false
+        }
+
+      + ephemeral_block_device (known after apply)
+
+      + instance_market_options (known after apply)
+
+      + maintenance_options (known after apply)
+
+      + metadata_options (known after apply)
+
+      + network_interface (known after apply)
+
+      + primary_network_interface (known after apply)
+
+      + private_dns_name_options (known after apply)
+
+      + root_block_device {
+          + delete_on_termination = true
+          + device_name           = (known after apply)
+          + encrypted             = (known after apply)
+          + iops                  = (known after apply)
+          + kms_key_id            = (known after apply)
+          + tags_all              = (known after apply)
+          + throughput            = (known after apply)
+          + volume_id             = (known after apply)
+          + volume_size           = 20
+          + volume_type           = "gp3"
+        }
+
+      + secondary_network_interface (known after apply)
+
+      + timeouts {
+          + create = "1740s"
+        }
+    }
+
+  # aws_key_pair.openqa-keypair will be created
+  + resource "aws_key_pair" "openqa-keypair" {
+      + arn             = (known after apply)
+      + fingerprint     = (known after apply)
+      + id              = (known after apply)
+      + key_name        = (known after apply)
+      + key_name_prefix = (known after apply)
+      + key_pair_id     = (known after apply)
+      + key_type        = (known after apply)
+      + public_key      = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICyJcD1KMBRLyzFxrp5w9aity1aFF1xZXmZrs0Xxk193"
+      + region          = "eu-west-1"
+      + tags_all        = (known after apply)
+    }
+
+  # random_id.service[0] will be created
+  + resource "random_id" "service" {
+      + b64_std     = (known after apply)
+      + b64_url     = (known after apply)
+      + byte_length = 8
+      + dec         = (known after apply)
+      + hex         = (known after apply)
+      + id          = (known after apply)
+      + keepers     = {
+          + "name" = "openqa-suse-de"
+        }
+    }
+
+Plan: 3 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + public_ip = [
+      + (known after apply),
+    ]
+  + vm_name   = [
+      + (known after apply),
+    ]
+
+─────────────────────────────────────────────────────────────────────────────
+
+Saved the plan to: myplan
+
+To perform exactly these actions, run the following command to apply:
+    tofu apply "myplan"
+SCRIPT_FINISHEDLECRj-0-
+# _OANM=1; timeout -k 5 1800 env TF_LOG= tofu apply -no-color -input=false myplan > tf_apply_output 2>&1; echo rvGyg-$?-
+rvGyg-0-
+# cat > /tmp/scriptTTSfO.sh << 'EOT_TTSfO'; echo TTSfO-$?-
+> cat tf_apply_output
+> EOT_TTSfO
+TTSfO-0-
+# _OANM=1; echo TTSfO; bash -oe pipefail /tmp/scriptTTSfO.sh ; echo SCRIPT_FINISHEDTTSfO-$?-
+TTSfO
+random_id.service[0]: Creating...
+random_id.service[0]: Creation complete after 0s [id=jYN8oCaXQ7w]
+aws_key_pair.openqa-keypair: Creating...
+aws_key_pair.openqa-keypair: Creation complete after 0s [id=openqa-8d837ca0269743bc]
+aws_instance.openqa[0]: Creating...
+aws_instance.openqa[0]: Still creating... [10s elapsed]
+aws_instance.openqa[0]: Creation complete after 13s [id=i-0cbc7f33fc36543aa]
+
+Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+public_ip = [
+  "79.125.77.71",
+]
+vm_name = [
+  "i-0cbc7f33fc36543aa",
+]
+SCRIPT_FINISHEDTTSfO-0-
+# cat > /tmp/scriptBBAmA.sh << 'EOT_BBAmA'; echo BBAmA-$?-
+> tofu output -json
+> EOT_BBAmA
+BBAmA-0-
+# _OANM=1; echo BBAmA; bash -oe pipefail /tmp/scriptBBAmA.sh ; echo SCRIPT_FINISHEDBBAmA-$?-
+BBAmA
+{
+  "public_ip": {
+    "sensitive": false,
+    "type": [
+      "tuple",
+      [
+        "string"
+      ]
+    ],
+    "value": [
+      "79.125.77.71"
+    ]
+  },
+  "vm_name": {
+    "sensitive": false,
+    "type": [
+      "tuple",
+      [
+        "string"
+      ]
+    ],
+    "value": [
+      "i-0cbc7f33fc36543aa"
+    ]
+  }
+}
+SCRIPT_FINISHEDBBAmA-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptC0_rw.sh << 'EOT_C0_rw'; echo C0_rw-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[0]' 2>/dev/null
+> EOT_C0_rw
+C0_rw-0-
+# _OANM=1; echo C0_rw; bash -oe pipefail /tmp/scriptC0_rw.sh ; echo SCRIPT_FINISHEDC0_rw-$?-
+C0_rw
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDC0_rw-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptrkLnZ.sh << 'EOT_rkLnZ'; echo rkLnZ-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[]' 2>/dev/null
+> EOT_rkLnZ
+rkLnZ-0-
+# _OANM=1; echo rkLnZ; bash -oe pipefail /tmp/scriptrkLnZ.sh ; echo SCRIPT_FINISHEDrkLnZ-$?-
+rkLnZ
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDrkLnZ-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# cat > /tmp/scriptb8LYC.sh << 'EOT_b8LYC'; echo b8LYC-$?-
+> aws ec2 describe-instances --filter Name=instance-id,Values=i-0cbc7f33fc36543aa --region eu-west-1 | jq -r '.Reservations[0].Instances[0].PublicIpAddress'
+> EOT_b8LYC
+b8LYC-0-
+# _OANM=1; echo b8LYC; bash -oe pipefail /tmp/scriptb8LYC.sh ; echo SCRIPT_FINISHEDb8LYC-$?-
+b8LYC
+79.125.77.71
+SCRIPT_FINISHEDb8LYC-0-
+# _OANM=1; timeout -k 5 30 nc -vz -w 1 79.125.77.71 22; echo Oag9~-$?-
+nc: connect to 79.125.77.71 port 22 (tcp) timed out: Operation now in progress
+Oag9~-1-
+# _OANM=1; timeout -k 5 30 nc -vz -w 1 79.125.77.71 22; echo Oag9~-$?-
+Connection to 79.125.77.71 22 port [tcp/ssh] succeeded!
+Oag9~-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  -o ControlPath=none -o ConnectTimeout=10 -o strictHostKeyChecking=no -o UserKnownHostsFile=/dev/null "ec2-user@79.125.77.71" -- $'true'; echo 5Lzs_-$?-
+5Lzs_-0-
+# _OANM=1; test -f /home/bernhard/.ssh/known_hosts; echo AqyQe-$?-
+AqyQe-1-
+# _OANM=1; timeout -k 5 30 ssh-keyscan -T 20 79.125.77.71 | tee -a ~/.ssh/known_hosts  | grep -q .; echo dM1Q_-$?-
+# 79.125.77.71:22 SSH-2.0-OpenSSH_10.3
+# 79.125.77.71:22 SSH-2.0-OpenSSH_10.3
+# 79.125.77.71:22 SSH-2.0-OpenSSH_10.3
+# 79.125.77.71:22 SSH-2.0-OpenSSH_10.3
+# 79.125.77.71:22 SSH-2.0-OpenSSH_10.3
+dM1Q_-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  -o ControlPath=none "ec2-user@79.125.77.71" -- $'sudo -n true'; echo hUuYd-$?-
+hUuYd-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptrkLnZ.sh << 'EOT_rkLnZ'; echo rkLnZ-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[]' 2>/dev/null
+> EOT_rkLnZ
+rkLnZ-0-
+# _OANM=1; echo rkLnZ; bash -oe pipefail /tmp/scriptrkLnZ.sh ; echo SCRIPT_FINISHEDrkLnZ-$?-
+rkLnZ
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDrkLnZ-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# _OANM=1; aws ec2 get-console-output --latest --color=off --no-paginate --output text --instance-id i-0cbc7f33fc36543aa &> /tmp/console-beginning.txt; echo sLbgv-$?-
+sLbgv-0-
+# cat > /tmp/scriptsrIQK.sh << 'EOT_srIQK'; echo srIQK-$?-
+> du /tmp/console-beginning.txt | cut -f1
+> EOT_srIQK
+srIQK-0-
+# _OANM=1; echo srIQK; bash -oe pipefail /tmp/scriptsrIQK.sh ; echo SCRIPT_FINISHEDsrIQK-$?-
+srIQK
+52
+SCRIPT_FINISHEDsrIQK-0-
+# _OANM=1; curl --form upload=@/tmp/console-beginning.txt --form upname=prepare_instance-console-beginning.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/console-beginning.txt; echo n7prV-$?-
+OK: prepare_instance-console-beginning.txt
+n7prV-0-
+# _OANM=1; timeout -k 5 150s aws ec2 get-console-screenshot --instance-id i-0cbc7f33fc36543aa | jq -r '.ImageData' | base64 --decode > /tmp/console.jpg; echo l06~z-$?-
+l06~z-0-
+# cat > /tmp/script1PTTm.sh << 'EOT_1PTTm'; echo 1PTTm-$?-
+> du /tmp/console.jpg | cut -f1
+> EOT_1PTTm
+1PTTm-0-
+# _OANM=1; echo 1PTTm; bash -oe pipefail /tmp/script1PTTm.sh ; echo SCRIPT_FINISHED1PTTm-$?-
+1PTTm
+24
+SCRIPT_FINISHED1PTTm-0-
+# _OANM=1; curl --form upload=@/tmp/console.jpg --form upname=prepare_instance-console.jpg --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/console.jpg; echo bxiiY-$?-
+OK: prepare_instance-console.jpg
+bxiiY-0-
+# _OANM=1; echo -e 'Host sut\n  Hostname 79.125.77.71' >> ~/.ssh/config; echo orrBt-$?-
+orrBt-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'test -d /home/bernhard || sudo useradd -m bernhard'; echo DX2YS-$?-
+DX2YS-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'echo -e "nots3cr3t\nnots3cr3t" | sudo passwd bernhard'; echo 4JvTh-$?-
+New password: Retype new password: passwd: password updated successfully
+4JvTh-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo install -o bernhard -g users -m 0700 -dD /home/bernhard/.ssh'; echo TTtGV-$?-
+TTtGV-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo install -o bernhard -g users -m 0644 ~/.ssh/authorized_keys /home/bernhard/.ssh/'; echo Yw8HJ-$?-
+Yw8HJ-0-
+# _OANM=1; install -o bernhard -g users -m 0700 -dD /home/bernhard/.ssh; echo 5Lqmy-$?-
+5Lqmy-0-
+# _OANM=1; install -o bernhard -g users -m 0600 ~/.ssh/* /home/bernhard/.ssh/; echo r3ZHC-$?-
+r3ZHC-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'echo "PermitRootLogin without-password" | sudo tee /etc/ssh/sshd_config.d/10-root-login.conf'; echo yKaDb-$?-
+PermitRootLogin without-password
+yKaDb-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo find /etc/ssh -maxdepth 2 -type f -path \'/etc/ssh/sshd_config*\' -exec sed -i "s/PermitRootLogin no/PermitRootLogin prohibit-password/g" {} +'; echo VP2nX-$?-
+VP2nX-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo systemctl reload sshd'; echo bmzRJ-$?-
+bmzRJ-0-
+# _OANM=1; timeout -k 5 30 nc -vz -w 1 79.125.77.71 22; echo Oag9~-$?-
+Connection to 79.125.77.71 22 port [tcp/ssh] succeeded!
+Oag9~-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  -o ControlPath=none -o ConnectTimeout=10 -o strictHostKeyChecking=no -o UserKnownHostsFile=/dev/null "ec2-user@79.125.77.71" -- $'true'; echo 5Lzs_-$?-
+5Lzs_-0-
+# cat > /tmp/scriptB888T.sh << 'EOT_B888T'; echo B888T-$?-
+> ssh -E /var/tmp/ssh_sut.log  -o LogLevel=ERROR "ec2-user@79.125.77.71" -- $'sudo sshd -G'
+> EOT_B888T
+B888T-0-
+# _OANM=1; echo B888T; bash -oe pipefail /tmp/scriptB888T.sh ; echo SCRIPT_FINISHEDB888T-$?-
+B888T
+port 22
+addressfamily any
+listenaddress [::]:22
+listenaddress 0.0.0.0:22
+usepam yes
+pamservicename sshd
+logingracetime 120
+x11displayoffset 10
+maxauthtries 6
+maxsessions 10
+clientaliveinterval 0
+clientalivecountmax 3
+requiredrsasize 2048
+streamlocalbindmask 0177
+unusedconnectiontimeout none
+permitrootlogin prohibit-password
+ignorerhosts yes
+ignoreuserknownhosts no
+hostbasedauthentication no
+hostbasedusesnamefrompacketonly no
+pubkeyauthentication yes
+kerberosauthentication no
+kerberosorlocalpasswd yes
+kerberosticketcleanup yes
+kerberosuniqueccache no
+gssapiauthentication no
+gssapicleanupcredentials yes
+gssapidelegatecredentials yes
+gssapistrictacceptorcheck yes
+gssapikeyexchange no
+gssapistorecredentialsonrekey no
+gssapikexalgorithms gss-curve25519-sha256-,gss-nistp256-sha256-,gss-group14-sha256-,gss-group16-sha512-
+passwordauthentication no
+kbdinteractiveauthentication no
+printmotd no
+x11forwarding yes
+x11uselocalhost yes
+permittty yes
+permituserrc yes
+strictmodes yes
+tcpkeepalive yes
+permitemptypasswords no
+compression yes
+gatewayports no
+usedns no
+allowtcpforwarding yes
+allowagentforwarding yes
+disableforwarding no
+allowstreamlocalforwarding yes
+streamlocalbindunlink no
+fingerprinthash SHA256
+exposeauthinfo no
+refuseconnection no
+pidfile /run/sshd.pid
+modulifile /etc/ssh/moduli
+xauthlocation /usr/bin/xauth
+ciphers aes256-gcm@openssh.com,chacha20-poly1305@openssh.com,aes256-ctr,aes128-gcm@openssh.com,aes128-ctr
+macs hmac-sha2-256-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha2-256,hmac-sha1,umac-128@openssh.com,hmac-sha2-512
+banner none
+forcecommand none
+chrootdirectory none
+trustedusercakeys none
+securitykeyprovider internal
+authorizedprincipalsfile none
+versionaddendum none
+authorizedkeyscommand none
+authorizedkeyscommanduser none
+authorizedprincipalscommand none
+authorizedprincipalscommanduser none
+hostkeyagent none
+kexalgorithms sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,mlkem768x25519-sha256,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group14-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512
+casignaturealgorithms ecdsa-sha2-nistp256,sk-ecdsa-sha2-nistp256@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,ssh-ed25519,sk-ssh-ed25519@openssh.com,rsa-sha2-256,rsa-sha2-512
+hostbasedacceptedalgorithms ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com
+hostkeyalgorithms ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com
+pubkeyacceptedalgorithms ecdsa-sha2-nistp256,ecdsa-sha2-nistp256-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,rsa-sha2-256,rsa-sha2-256-cert-v01@openssh.com,rsa-sha2-512,rsa-sha2-512-cert-v01@openssh.com
+sshdsessionpath /usr/libexec/ssh/sshd-session
+sshdauthpath /usr/libexec/ssh/sshd-auth
+persourcepenaltyexemptlist none
+loglevel INFO
+syslogfacility AUTH
+authorizedkeysfile .ssh/authorized_keys
+hostkey /etc/ssh/ssh_host_rsa_key
+hostkey /etc/ssh/ssh_host_ecdsa_key
+hostkey /etc/ssh/ssh_host_ed25519_key
+acceptenv LANG
+acceptenv LC_CTYPE
+acceptenv LC_NUMERIC
+acceptenv LC_TIME
+acceptenv LC_COLLATE
+acceptenv LC_MONETARY
+acceptenv LC_MESSAGES
+acceptenv LC_PAPER
+acceptenv LC_NAME
+acceptenv LC_ADDRESS
+acceptenv LC_TELEPHONE
+acceptenv LC_MEASUREMENT
+acceptenv LC_IDENTIFICATION
+acceptenv LC_ALL
+acceptenv LC_TERMINAL
+acceptenv LC_TERMINAL_VERSION
+acceptenv COLORTERM
+acceptenv TERM_PROGRAM
+acceptenv TERM_PROGRAM_VERSION
+authenticationmethods any
+channeltimeout none
+subsystem sftp /usr/libexec/ssh/sftp-server
+maxstartups 10:30:100
+persourcemaxstartups none
+persourcenetblocksize 32:128
+permittunnel no
+ipqos lowdelay throughput
+rekeylimit 0 0
+permitopen any
+permitlisten any
+permituserenvironment no
+pubkeyauthoptions none
+persourcepenalties crash:90.000000 authfail:5.000000 noauth:1.000000 invaliduser:5.000000 grace-exceeded:10.000000 refuseconnection:10.000000 max:600.000000 min:15.000000 max-sources4:65536 max-sources6:65536 overflow:permissive overflow6:permissive
+SCRIPT_FINISHEDB888T-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'echo -e "nots3cr3t\nnots3cr3t" | sudo passwd root'; echo oKIdJ-$?-
+New password: Retype new password: passwd: password updated successfully
+oKIdJ-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo install -o root -g root -m 0700 -dD /root/.ssh'; echo Yy9Wa-$?-
+Yy9Wa-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo install -o root -g root -m 0644 /home/ec2-user/.ssh/authorized_keys /root/.ssh/'; echo ExNsY-$?-
+ExNsY-0-
+# _OANM=1; touch /var/tmp/ssh_sut.log; chmod 777 /var/tmp/ssh_sut.log; echo ph4p1-$?-
+ph4p1-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'echo "bernhard ALL=(ALL) ALL" | sudo tee /etc/sudoers.d/010_openqa'; echo holNb-$?-
+bernhard ALL=(ALL) ALL
+holNb-0-
+# 
+# ~.
+bash: ~.: command not found
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'grep "smt-ec2.susecloud.net" /etc/hosts'; echo QdbYn-$?-
+QdbYn-1-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'ping -c3 1.1.1.1'; echo bJYYr-$?-
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=55 time=1.15 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=55 time=1.07 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=55 time=1.04 ms
+
+--- 1.1.1.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 1.042/1.089/1.152/0.046 ms
+bJYYr-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'curl -w \'time_namelookup:\t%{time_namelookup} s\ntime_connect:\t\t%{time_connect} s\ntime_appconnect:\t%{time_appconnect} s\ntime_pretransfer:\t%{time_pretransfer} s\ntime_redirect:\t\t%{time_redirect} s\ntime_starttransfer:\t%{time_starttransfer} s\ntime_total:\t\t%{time_total} s\n\' -o /dev/null -v https://smt-ec2.susecloud.net/'; echo g~BYD-$?-
+* Could not resolve host: smt-ec2.susecloud.net
+* Could not resolve host: smt-ec2.susecloud.net
+* Could not resolve: smt-ec2.susecloud.net:443
+* closing connection #0
+curl: (6) Could not resolve host: smt-ec2.susecloud.net
+time_namelookup:	0.000000 s
+time_connect:		0.000000 s
+time_appconnect:	0.000000 s
+time_pretransfer:	0.015672 s
+time_redirect:		0.000000 s
+time_starttransfer:	0.015672 s
+time_total:		0.015674 s
+g~BYD-6-
+# 
+# ~.
+bash: ~.: command not found
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo cloud-init status --wait'; echo _ShJe-$?-
+status: done
+_ShJe-0-
+# cat > /tmp/scriptHNdDq.sh << 'EOT_HNdDq'; echo HNdDq-$?-
+> ssh -E /var/tmp/ssh_sut.log  -o LogLevel=ERROR "ec2-user@79.125.77.71" -- $'sudo cloud-init status --long'
+> EOT_HNdDq
+HNdDq-0-
+# _OANM=1; echo HNdDq; bash -oe pipefail /tmp/scriptHNdDq.sh ; echo SCRIPT_FINISHEDHNdDq-$?-
+HNdDq
+status: done
+extended_status: done
+boot_status_code: enabled-by-generator
+last_update: Thu, 01 Jan 1970 00:00:35 +0000
+detail: DataSourceEc2Local
+errors: []
+recoverable_errors: {}
+SCRIPT_FINISHEDHNdDq-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo cloud-id | grep \'^aws$\''; echo oJFa_-$?-
+aws
+oJFa_-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo cloud-init collect-logs'; echo zoCvX-$?-
+Wrote /home/ec2-user/cloud-init.tar.gz
+WARNING:
+Sensitive data may have been included in the collected logs.
+Please review the contents of the tarball before sharing or
+rerun with --redact-sensitive to redact sensitive data.
+zoCvX-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo chown $(id -un) ~/cloud-init.tar.gz'; echo jXtU5-$?-
+jXtU5-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.vStZYjjsVt
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:~/cloud-init.tar.gz" "/tmp/tmp.vStZYjjsVt/cloud-init.tar.gz"; echo vXd7s-$?-
+cloud-init.tar.gz                                                                                                                                                                                                                                                                                                                                                                                                                                                                               0%    0     0.0KB/s   --:-- ETAcloud-init.tar.gz                                                                                                                                                                                                                                                                                                                                                                                                                                                                             100%   73KB 682.0KB/s   00:00    
+vXd7s-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.vStZYjjsVt/cloud-init.tar.gz --form upname=check_cloudinit-cloud-init.tar.gz --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/cloud-init.tar.gz; echo uY054-$?-
+OK: check_cloudinit-cloud-init.tar.gz
+uY054-0-
+# _OANM=1; test -d '/tmp/tmp.vStZYjjsVt' && rm -rf '/tmp/tmp.vStZYjjsVt'; echo nP1l7-$?-
+nP1l7-0-
+# 
+# ~.
+bash: ~.: command not found
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; timeout -k 5 20 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'! pgrep -a "zypper|packagekit|purge-kernels|rpm|snapper|transactional-u"'; echo 4trF3-$?-
+4trF3-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'test -s /etc/resolv.conf && grep -Eq \'^[[:space:]]*nameserver[[:space:]]+[^[:space:]]+\' /etc/resolv.conf'; echo LSmZ_-$?-
+LSmZ_-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'getent ahosts scc.suse.com'; echo hibeQ-$?-
+63.181.213.2    STREAM op-nlb-3-prod-4451be7c86e94034.elb.eu-central-1.amazonaws.com
+63.181.213.2    DGRAM  
+63.181.213.2    RAW    
+18.198.47.126   STREAM 
+18.198.47.126   DGRAM  
+18.198.47.126   RAW    
+2a05:d014:894:6002:16be:61c:e32b:481e STREAM 
+2a05:d014:894:6002:16be:61c:e32b:481e DGRAM  
+2a05:d014:894:6002:16be:61c:e32b:481e RAW    
+2a05:d014:894:6001:4672:2d16:6371:f5ad STREAM 
+2a05:d014:894:6001:4672:2d16:6371:f5ad DGRAM  
+2a05:d014:894:6001:4672:2d16:6371:f5ad RAW    
+hibeQ-0-
+# cat > /tmp/scriptEi_Pm.sh << 'EOT_Ei_Pm'; echo Ei_Pm-$?-
+> ssh -E /var/tmp/ssh_sut.log  -o LogLevel=ERROR "ec2-user@79.125.77.71" -- $'rpm -q --queryformat "%{VERSION}\n" cloud-regionsrv-client'
+> EOT_Ei_Pm
+Ei_Pm-0-
+# _OANM=1; echo Ei_Pm; bash -oe pipefail /tmp/scriptEi_Pm.sh ; echo SCRIPT_FINISHEDEi_Pm-$?-
+Ei_Pm
+11.0.3
+SCRIPT_FINISHEDEi_Pm-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo registercloudguest  -r INTERNAL-USE-ONLY-00b9-5ae2'; echo sSwgz-$?-
+2026-12-24 21:22:51,698: INFO: Adding podman support
+2026-12-24 21:22:51,702: INFO: Instance registry setup completed, all existing shell sessions require a restart !
+2026-12-24 21:22:51,703: INFO: Registration succeeded
+sSwgz-0-
+# _OANM=1; ssh -O check ec2-user@79.125.77.71; echo k2AhH-$?-
+Master running (pid=2699)
+k2AhH-0-
+# _OANM=1; ssh -O exit ec2-user@79.125.77.71; echo s5rNT-$?-
+Exit request sent.
+s5rNT-0-
+# _OANM=1; timeout -k 5 20 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'! pgrep -a "zypper|packagekit|purge-kernels|rpm|snapper|transactional-u"'; echo 4trF3-$?-
+4trF3-0-
+# _OANM=1; timeout -k 5 20 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'! pgrep -a "zypper|packagekit|purge-kernels|rpm|snapper|transactional-u"'; echo 4trF3-$?-
+4trF3-0-
+# _OANM=1; timeout --foreground -k 10s 900 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo env ZYPP_LOCK_TIMEOUT=300 zypper -n --gpg-auto-import-keys ref'; echo LAORh-$?-
+Refreshing service 'SUSE_Linux_Enterprise_Server_x86_64'.
+Retrieving repository 'SLE-Product-SLES-16.1' metadata [..
+Looking for gpg keys in repository SLE-Product-SLES-16.1.
+  gpgkey=plugin:/susecloud/repodata/repomd.xml.key?credentials=SUSE_Linux_Enterprise_Server_x86_64&path=/repo/SUSE/Products/SLE-Product-SLES/16.1/x86_64/product/
+.....done]
+Building repository 'SLE-Product-SLES-16.1' cache [....done]
+All repositories have been refreshed.
+LAORh-0-
+# cat > /tmp/scriptlmiMO.sh << 'EOT_lmiMO'; echo lmiMO-$?-
+> ssh -E /var/tmp/ssh_sut.log  -o LogLevel=ERROR "ec2-user@79.125.77.71" -- $'sudo zypper lr'
+> EOT_lmiMO
+lmiMO-0-
+# _OANM=1; echo lmiMO; bash -oe pipefail /tmp/scriptlmiMO.sh ; echo SCRIPT_FINISHEDlmiMO-$?-
+lmiMO
+Refreshing service 'SUSE_Linux_Enterprise_Server_x86_64'.
+Repository priorities are without effect. All enabled repositories share the same priority.
+
+# | Alias                                                                  | Name                               | Enabled | GPG Check | Refresh
+--+------------------------------------------------------------------------+------------------------------------+---------+-----------+--------
+1 | SUSE_Linux_Enterprise_Server_x86_64:NVIDIA-GPU-Compute-Toolkit-CUDA-16 | NVIDIA-GPU-Compute-Toolkit-CUDA-16 | No      | ----      | ----
+2 | SUSE_Linux_Enterprise_Server_x86_64:NVIDIA-Graphics-Drivers-16.1       | NVIDIA-Graphics-Drivers-16.1       | No      | ----      | ----
+3 | SUSE_Linux_Enterprise_Server_x86_64:SLE-Product-SLES-16.1              | SLE-Product-SLES-16.1              | Yes     | (r ) Yes  | Yes
+4 | SUSE_Linux_Enterprise_Server_x86_64:SLE-Product-SLES-16.1-Debug        | SLE-Product-SLES-16.1-Debug        | No      | ----      | ----
+5 | SUSE_Linux_Enterprise_Server_x86_64:SLE-Product-SLES-16.1-Source       | SLE-Product-SLES-16.1-Source       | No      | ----      | ----
+SCRIPT_FINISHEDlmiMO-0-
+# cat > /tmp/scriptkuxNT.sh << 'EOT_kuxNT'; echo kuxNT-$?-
+> ssh -E /var/tmp/ssh_sut.log  -o LogLevel=ERROR "ec2-user@79.125.77.71" -- $'sudo zypper ls'
+> EOT_kuxNT
+kuxNT-0-
+# _OANM=1; echo kuxNT; bash -oe pipefail /tmp/scriptkuxNT.sh ; echo SCRIPT_FINISHEDkuxNT-$?-
+kuxNT
+# | Alias                               | Name                                | Enabled | GPG Check | Refresh | Type
+--+-------------------------------------+-------------------------------------+---------+-----------+---------+-----
+1 | SUSE_Linux_Enterprise_Server_x86_64 | SUSE_Linux_Enterprise_Server_x86_64 | Yes     | ----      | Yes     | ris
+SCRIPT_FINISHEDkuxNT-0-
+# _OANM=1; timeout -k 5 20 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'! pgrep -a "zypper|packagekit|purge-kernels|rpm|snapper|transactional-u"'; echo 4trF3-$?-
+4trF3-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo SUSEConnect -s'; echo ~Rjqy-$?-
+[{"identifier":"SLES","version":"16.1","arch":"x86_64","status":"Registered"}]
+~Rjqy-0-
+# cat > /tmp/scriptL3SCZ.sh << 'EOT_L3SCZ'; echo L3SCZ-$?-
+> ssh -E /var/tmp/ssh_sut.log  -o LogLevel=ERROR "ec2-user@79.125.77.71" -- $'sudo SUSEConnect -s'
+> EOT_L3SCZ
+L3SCZ-0-
+# _OANM=1; echo L3SCZ; bash -oe pipefail /tmp/scriptL3SCZ.sh ; echo SCRIPT_FINISHEDL3SCZ-$?-
+L3SCZ
+[{"identifier":"SLES","version":"16.1","arch":"x86_64","status":"Registered"}]
+SCRIPT_FINISHEDL3SCZ-0-
+# 
+# ~.
+bash: ~.: command not found
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'hostname -f'; echo kze5R-$?-
+ip-10-11-10-53.eu-west-1.compute.internal
+kze5R-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'uname -a && cat /etc/os-release'; echo lQ2QH-$?-
+Linux ip-10-11-10-53 6.12.0-160100.10-default #1 SMP PREEMPT_DYNAMIC Tue Dec  1 00:02:27 UTC 2026 (9eb689d) x86_64 x86_64 x86_64 GNU/Linux
+# The NAME and PRETTY_NAME fields have been chosen to state compatibility between our products.
+# The use of "SLES" and "SUSE Linux Enterprise" rather than a more generic name is due to backward compatibility with existing OS detection code in applications of third party vendors.
+NAME="SLES"
+PRETTY_NAME="SUSE Linux Enterprise Server 16.1"
+VARIANT="Enterprise Server"
+VARIANT_ID="server"
+VERSION="16.1"
+VERSION_ID="16.1"
+ANSI_COLOR="0;32"
+ID="sles"
+ID_LIKE="suse opensuse"
+CPE_NAME="cpe:/o:suse:sles:16:16.1"
+SUSE_SUPPORT_PRODUCT="SUSE Linux Enterprise Server"
+SUSE_SUPPORT_PRODUCT_VERSION="16.1"
+HOME_URL="https://www.suse.com/products/server/"
+DOCUMENTATION_URL="https://documentation.suse.com/sles/16.1/"
+LOGO="distributor-logo"
+lQ2QH-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'ps aux | nl'; echo Z7GNr-$?-
+     1	USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+     2	root           1  5.3  0.6  55780 48324 ?        Ss   21:21   0:03 /usr/lib/systemd/systemd --switched-root --system --deserialize=52 dis_ucode_ldr
+     3	root           2  0.0  0.0      0     0 ?        S    21:21   0:00 [kthreadd]
+     4	root           3  0.0  0.0      0     0 ?        S    21:21   0:00 [pool_workqueue_release]
+     5	root           4  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-kvfree_rcu_reclaim]
+     6	root           5  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-rcu_gp]
+     7	root           6  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-sync_wq]
+     8	root           7  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-slub_flushwq]
+     9	root           8  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-netns]
+    10	root           9  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/0:0-rcu_gp]
+    11	root          10  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/0:0H-events_highpri]
+    12	root          11  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/0:1-cgroup_destroy]
+    13	root          12  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:0-btrfs-endio-meta]
+    14	root          13  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-mm_percpu_wq]
+    15	root          14  0.0  0.0      0     0 ?        I    21:21   0:00 [rcu_tasks_kthread]
+    16	root          15  0.0  0.0      0     0 ?        I    21:21   0:00 [rcu_tasks_rude_kthread]
+    17	root          16  0.0  0.0      0     0 ?        I    21:21   0:00 [rcu_tasks_trace_kthread]
+    18	root          17  0.0  0.0      0     0 ?        S    21:21   0:00 [ksoftirqd/0]
+    19	root          18  0.1  0.0      0     0 ?        I    21:21   0:00 [rcu_preempt]
+    20	root          19  0.0  0.0      0     0 ?        S    21:21   0:00 [rcu_exp_par_gp_kthread_worker/0]
+    21	root          20  0.0  0.0      0     0 ?        S    21:21   0:00 [rcu_exp_gp_kthread_worker]
+    22	root          21  0.0  0.0      0     0 ?        S    21:21   0:00 [migration/0]
+    23	root          22  0.0  0.0      0     0 ?        S    21:21   0:00 [idle_inject/0]
+    24	root          23  0.0  0.0      0     0 ?        S    21:21   0:00 [cpuhp/0]
+    25	root          24  0.0  0.0      0     0 ?        S    21:21   0:00 [cpuhp/1]
+    26	root          25  0.0  0.0      0     0 ?        S    21:21   0:00 [idle_inject/1]
+    27	root          26  0.3  0.0      0     0 ?        S    21:21   0:00 [migration/1]
+    28	root          27  0.0  0.0      0     0 ?        S    21:21   0:00 [ksoftirqd/1]
+    29	root          28  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/1:0-events]
+    30	root          29  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/1:0H-events_highpri]
+    31	root          31  0.5  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:1-events_unbound]
+    32	root          32  0.0  0.0      0     0 ?        S    21:21   0:00 [kdevtmpfs]
+    33	root          33  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-inet_frag_wq]
+    34	root          34  0.0  0.0      0     0 ?        S    21:21   0:00 [kauditd]
+    35	root          35  0.0  0.0      0     0 ?        S    21:21   0:00 [khungtaskd]
+    36	root          36  0.0  0.0      0     0 ?        S    21:21   0:00 [oom_reaper]
+    37	root          37  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:2-events_unbound]
+    38	root          38  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-writeback]
+    39	root          39  0.0  0.0      0     0 ?        S    21:21   0:00 [kcompactd0]
+    40	root          40  0.0  0.0      0     0 ?        SN   21:21   0:00 [ksmd]
+    41	root          41  0.0  0.0      0     0 ?        SN   21:21   0:00 [khugepaged]
+    42	root          42  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-kblockd]
+    43	root          43  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-blkcg_punt_bio]
+    44	root          44  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-kintegrityd]
+    45	root          45  0.0  0.0      0     0 ?        S    21:21   0:00 [irq/9-acpi]
+    46	root          46  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/1:1-events]
+    47	root          47  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-tpm_dev_wq]
+    48	root          48  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-edac-poller]
+    49	root          49  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-devfreq_wq]
+    50	root          50  0.0  0.0      0     0 ?        S    21:21   0:00 [watchdogd]
+    51	root          51  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-quota_events_unbound]
+    52	root          52  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/0:1H-kblockd]
+    53	root          53  0.0  0.0      0     0 ?        S    21:21   0:00 [kswapd0]
+    54	root          70  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-kthrotld]
+    55	root          72  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-mld]
+    56	root          73  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/0:2-events]
+    57	root          74  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-ipv6_addrconf]
+    58	root          79  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-kstrp]
+    59	root          80  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/u9:0]
+    60	root          88  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-cryptd]
+    61	root         104  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:3-events_unbound]
+    62	root         107  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:4-events_unbound]
+    63	root         112  0.1  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:5-btrfs-endio-write]
+    64	root         116  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:6-events_unbound]
+    65	root         119  0.4  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:7-btrfs-endio-write]
+    66	root         122  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:8-btrfs-endio]
+    67	root         128  0.1  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:9-btrfs-endio]
+    68	root         137  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:10-btrfs-endio]
+    69	root         147  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/u8:11]
+    70	root         203  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-charger_manager]
+    71	root         204  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/1:1H-kblockd]
+    72	root         206  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/1:2-cgroup_destroy]
+    73	root         249  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/0:3-events]
+    74	root         274  0.0  0.0      0     0 ?        I    21:21   0:00 [kworker/0:4-events]
+    75	root         455  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-rpciod]
+    76	root         456  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-xprtiod]
+    77	root         557  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-ena]
+    78	root         573  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-nvme-wq]
+    79	root         574  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-nvme-reset-wq]
+    80	root         575  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-nvme-delete-wq]
+    81	root         576  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-nvme-auth-wq]
+    82	root         588  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-nvme_tcp_wq]
+    83	root         979  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-worker]
+    84	root         980  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-delalloc]
+    85	root         981  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-flush_delalloc]
+    86	root         982  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-cache]
+    87	root         983  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-fixup]
+    88	root         984  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-endio]
+    89	root         985  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-endio-meta]
+    90	root         986  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-rmw]
+    91	root         987  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-endio-write]
+    92	root         988  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-compressed-write]
+    93	root         989  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-freespace-write]
+    94	root         990  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-delayed-meta]
+    95	root         991  0.0  0.0      0     0 ?        I<   21:21   0:00 [kworker/R-btrfs-qgroup-rescan]
+    96	root         992  0.0  0.0      0     0 ?        S    21:21   0:00 [btrfs-cleaner]
+    97	root         993  0.0  0.0      0     0 ?        S    21:21   0:00 [btrfs-transaction]
+    98	root        1173  0.0  0.0      0     0 ?        S    21:22   0:00 [psimon]
+    99	root        1186  0.7  0.2  42080 17236 ?        Ss   21:22   0:00 /usr/lib/systemd/systemd-journald
+   100	root        1233  0.3  0.2  48360 20420 ?        Ss   21:22   0:00 /usr/lib/systemd/systemd-udevd
+   101	root        1234  0.0  0.0      0     0 ?        S    21:22   0:00 [psimon]
+   102	root        1364  0.0  0.0  86604  2212 ?        S<sl 21:22   0:00 /sbin/auditd
+   103	root        1366  0.0  0.0   6436  3300 ?        S<   21:22   0:00 /usr/sbin/sedispatch
+   104	message+    1386  0.0  0.0   8984  4216 ?        Ss   21:22   0:00 /usr/bin/dbus-broker-launch --scope system --audit
+   105	message+    1405  0.3  0.0   5260  3200 ?        S    21:22   0:00 dbus-broker --log 4 --controller 9 --machine-id ec28c84f78e07aa124fbcae4894b8485 --max-bytes 536870912 --max-fds 4096 --max-matches 131072 --audit
+   106	root        1409  0.2  0.0  80820  3856 ?        Ssl  21:22   0:00 /usr/sbin/irqbalance --banmod megaraid_sas
+   107	root        1412  0.3  0.2  32268 23800 ?        Ss   21:22   0:00 /usr/lib/systemd/systemd-logind
+   108	root        1486  0.0  0.0      0     0 ?        I<   21:22   0:00 [kworker/R-cfg80211]
+   109	root        1506  0.4  0.2 477648 21256 ?        Ssl  21:22   0:00 /usr/sbin/NetworkManager --no-daemon
+   110	chrony      1513  0.3  0.0  88284  6592 ?        Ss   21:22   0:00 /usr/sbin/chronyd -n -f /usr/etc/chrony.conf
+   111	root        1864  0.0  0.0   3208  2248 tty1     Ss+  21:22   0:00 /sbin/agetty -o -- \u --noreset --noclear - linux
+   112	root        1868  0.0  0.0   5776  2528 ttyS0    Ss+  21:22   0:00 /sbin/agetty -o -- \u --noreset --noclear --keep-baud 115200,57600,38400,9600 - vt220
+   113	root        1872  0.1  0.1  12340  9608 ?        Ss   21:22   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+   114	root        1873  0.0  0.0 290308  5972 ?        Ssl  21:22   0:00 /usr/sbin/rsyslogd -n -iNONE
+   115	ec2-user    2038  0.5  0.3  34888 28140 ?        Ss   21:22   0:00 /usr/lib/systemd/systemd --user
+   116	ec2-user    2040  0.0  0.0  22440  4164 ?        S    21:22   0:00 (sd-pam)
+   117	root        2673  0.0  0.0      0     0 ?        I<   21:22   0:00 [kworker/R-tls-strp]
+   118	root        2839  0.2  0.1  19232 13068 ?        Ss   21:22   0:00 sshd-session: ec2-user [priv]
+   119	ec2-user    2842  0.1  0.1  19472  8744 ?        S    21:22   0:00 sshd-session: ec2-user@notty
+   120	ec2-user    3108 33.3  0.0   7308  5924 ?        Ss   21:22   0:00 bash -c ps aux | nl
+   121	ec2-user    3124  0.0  0.0   6816  4116 ?        R    21:22   0:00 ps aux
+   122	ec2-user    3125  0.0  0.0   2948  1864 ?        S    21:22   0:00 nl
+Z7GNr-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'ip -c=never a s && ip -c=never r s && ip -c=never -6 r s'; echo 8MsW8-$?-
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 qdisc mq state UP group default qlen 1000
+    link/ether 02:ff:d4:3f:c8:05 brd ff:ff:ff:ff:ff:ff
+    altname enp0s5
+    altname ens5
+    altname enx02ffd43fc805
+    inet 10.11.10.53/22 brd 10.11.11.255 scope global dynamic noprefixroute eth0
+       valid_lft 3558sec preferred_lft 3558sec
+    inet6 fe80::2904:307d:a25b:607c/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+default via 10.11.8.1 dev eth0 proto dhcp src 10.11.10.53 metric 100 
+10.11.8.0/22 dev eth0 proto kernel scope link src 10.11.10.53 metric 100 
+fe80::/64 dev eth0 proto kernel metric 1024 pref medium
+8MsW8-0-
+# _OANM=1; timeout -k 5 30 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'cat /etc/hosts /etc/resolv.conf'; echo JbgP4-$?-
+#
+# hosts         This file describes a number of hostname-to-address
+#               mappings for the TCP/IP subsystem.  It is mostly
+#               used at boot time, when no name servers are running.
+#               On small systems, this file can be used instead of a
+#               "named" name server.
+# Syntax:
+#    
+# IP-Address  Full-Qualified-Hostname  Short-Hostname
+#
+
+127.0.0.1	localhost localhost.localdomain
+::1		localhost localhost.localdomain ipv6-localhost ipv6-loopback
+
+# special IPv6 addresses
+fe00::0         ipv6-localnet
+
+ff00::0         ipv6-mcastprefix
+ff02::1         ipv6-allnodes
+ff02::2         ipv6-allrouters
+ff02::3         ipv6-allhosts
+
+
+# Added by SMT registration do not remove, retain comment as well
+54.246.90.215	smt-ec2.susecloud.net	smt-ec2
+54.246.90.215	registry-ec2.susecloud.net
+# Generated by NetworkManager
+search eu-west-1.compute.internal
+nameserver 10.11.0.2
+JbgP4-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'lsblk'; echo pTQSe-$?-
+NAME        MAJ:MIN RM SIZE RO TYPE MOUNTPOINTS
+nvme0n1     259:0    0  20G  0 disk 
+├─nvme0n1p1 259:4    0   2M  0 part 
+├─nvme0n1p2 259:5    0  20M  0 part /boot/efi
+└─nvme0n1p3 259:6    0  20G  0 part /usr/local
+                                    /root
+                                    /srv
+                                    /var
+                                    /opt
+                                    /home
+                                    /boot/writable
+                                    /boot/grub2/x86_64-efi
+                                    /boot/grub2/i386-pc
+                                    /.snapshots
+                                    /
+pTQSe-0-
+# _OANM=1; timeout -k 5 20 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'! pgrep -a "zypper|packagekit|purge-kernels|rpm|snapper|transactional-u"'; echo 4trF3-$?-
+4trF3-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo env ZYPP_LOCK_TIMEOUT=300 zypper -n --gpg-auto-import-keys ref'; echo Q_IoW-$?-
+Refreshing service 'SUSE_Linux_Enterprise_Server_x86_64'.
+Repository 'SLE-Product-SLES-16.1' is up to date.
+All repositories have been refreshed.
+Q_IoW-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo SUSEConnect --status-text'; echo o6Uve-$?-
+Installed Products:
+------------------------------------------
+
+  SUSE Linux Enterprise Server 16.1
+  (SLES/16.1/x86_64)
+
+  Registered
+  
+
+------------------------------------------
+
+
+o6Uve-0-
+# _OANM=1; timeout -k 5 20 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'! pgrep -a "zypper|packagekit|purge-kernels|rpm|snapper|transactional-u"'; echo 4trF3-$?-
+4trF3-0-
+# _OANM=1; timeout --foreground -k 10s 700 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo env ZYPP_LOCK_TIMEOUT=300 zypper -n lr -d'; echo 0OC2p-$?-
+Refreshing service 'SUSE_Linux_Enterprise_Server_x86_64'.
+# | Alias                                                                  | Name                               | Enabled | GPG Check | Refresh | Keep | Priority | Type   | URI                                                                                                                                     | Service
+--+------------------------------------------------------------------------+------------------------------------+---------+-----------+---------+------+----------+--------+-----------------------------------------------------------------------------------------------------------------------------------------+------------------------------------
+1 | SUSE_Linux_Enterprise_Server_x86_64:NVIDIA-GPU-Compute-Toolkit-CUDA-16 | NVIDIA-GPU-Compute-Toolkit-CUDA-16 | No      | ----      | ----    | -    |   99     | N/A    | https://developer.download.nvidia.com/compute/cuda/repos/suse16/x86_64/                                                                 | SUSE_Linux_Enterprise_Server_x86_64
+2 | SUSE_Linux_Enterprise_Server_x86_64:NVIDIA-Graphics-Drivers-16.1       | NVIDIA-Graphics-Drivers-16.1       | No      | ----      | ----    | -    |   99     | N/A    | https://download.nvidia.com/suse/sle16.1/                                                                                               | SUSE_Linux_Enterprise_Server_x86_64
+3 | SUSE_Linux_Enterprise_Server_x86_64:SLE-Product-SLES-16.1              | SLE-Product-SLES-16.1              | Yes     | (r ) Yes  | Yes     | -    |   99     | rpm-md | plugin:/susecloud?credentials=SUSE_Linux_Enterprise_Server_x86_64&path=/repo/SUSE/Products/SLE-Product-SLES/16.1/x86_64/product/        | SUSE_Linux_Enterprise_Server_x86_64
+4 | SUSE_Linux_Enterprise_Server_x86_64:SLE-Product-SLES-16.1-Debug        | SLE-Product-SLES-16.1-Debug        | No      | ----      | ----    | -    |   99     | N/A    | plugin:/susecloud?credentials=SUSE_Linux_Enterprise_Server_x86_64&path=/repo/SUSE/Products/SLE-Product-SLES/16.1/x86_64/product_debug/  | SUSE_Linux_Enterprise_Server_x86_64
+5 | SUSE_Linux_Enterprise_Server_x86_64:SLE-Product-SLES-16.1-Source       | SLE-Product-SLES-16.1-Source       | No      | ----      | ----    | -    |   99     | N/A    | plugin:/susecloud?credentials=SUSE_Linux_Enterprise_Server_x86_64&path=/repo/SUSE/Products/SLE-Product-SLES/16.1/x86_64/product_source/ | SUSE_Linux_Enterprise_Server_x86_64
+0OC2p-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'mkdir -p /var/tmp/instance_overview'; echo dPS8M-$?-
+dPS8M-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'rpm -qa | tee /var/tmp/instance_overview/rpm.list.txt'; echo 7vsDA-$?-
+btrfsmaintenance-0.5-160100.2.1.noarch
+regionServiceClientConfigEC2-5.0.0-160100.2.1.noarch
+cockpit-subscriptions-16.2-160100.2.1.noarch
+libnetfilter_conntrack3-1.1.0-160100.2.1.x86_64
+qrencode-4.1.1-160100.2.1.x86_64
+gpg-pubkey-39db7c82-66c5d91a
+compat-usrmerge-tools-84.87-160100.2.2.x86_64
+crypto-policies-20250714.cd6043a-160100.3.1.noarch
+libldap-data-2.6.13+157-160100.1.1.noarch
+system-user-root-20190513-160100.2.1.noarch
+filesystem-84.87-160100.2.1.x86_64
+glibc-2.40-160100.5.1.x86_64
+terminfo-base-6.5.20250531-160100.2.1.x86_64
+libncurses6-6.5.20250531-160100.2.1.x86_64
+libzstd1-1.5.7-160100.3.1.x86_64
+libz1-1.2.13-160100.2.1.x86_64
+libverto1-0.3.2-160100.2.1.x86_64
+libunistring5-1.3-160100.2.1.x86_64
+libsqlite3-0-3.55.0-160100.1.1.x86_64
+libsasl2-3-2.1.28-160100.3.1.x86_64
+libpopt0-1.19-160100.2.1.x86_64
+libpcre2-8-0-10.45-160100.4.1.x86_64
+libnpth0-1.8-160100.2.1.x86_64
+libnghttp2-14-1.68.1-160100.2.1.x86_64
+liblzma5-5.8.1-160100.2.1.x86_64
+liblua5_4-5-5.4.7-160100.2.1.x86_64
+libkeyutils1-1.6.3-160100.2.1.x86_64
+libjitterentropy3-3.6.3-160100.3.1.x86_64
+libgpg-error0-1.58-160100.3.1.x86_64
+libgmp10-6.3.0-160100.2.1.x86_64
+libgcc_s1-16.2.0+git9497-160100.3.1.x86_64
+libfa1-1.14.1-160100.2.1.x86_64
+libcom_err2-1.47.0-160100.3.1.x86_64
+libcap2-2.78-160100.2.1.x86_64
+libbz2-1-1.0.8-160100.3.1.x86_64
+libbrotlicommon1-1.1.0-160100.3.1.x86_64
+libattr1-2.6.0-160100.1.1.x86_64
+libacl1-2.4.0-160100.1.1.x86_64
+fillup-1.42-160100.2.1.x86_64
+libreadline8-8.2.13-160100.2.1.x86_64
+libidn2-0-2.3.8-160100.2.1.x86_64
+libselinux1-3.11-160100.3.1.x86_64
+libglib-2_0-0-2.84.4-160100.3.1.x86_64
+libxml2-2-2.13.8-160100.3.1.x86_64
+libksba8-1.6.7-160100.2.1.x86_64
+libgcrypt20-1.12.1-160100.2.3.x86_64
+libassuan9-3.0.2-160100.2.1.x86_64
+libstdc++6-16.2.0+git9497-160100.3.1.x86_64
+libudev1-257.13-160100.4.1.x86_64
+libbrotlidec1-1.1.0-160100.3.1.x86_64
+bash-5.2.37-160100.2.1.x86_64
+bash-sh-5.2.37-160100.2.1.noarch
+libpsl5-0.21.5-160100.2.1.x86_64
+libaugeas0-1.14.1-160100.2.1.x86_64
+libyaml-cpp0_8-0.8.0-160100.2.1.x86_64
+libsigc-2_0-0-2.12.1-160100.2.1.x86_64
+libboost_thread1_86_0-1.86.0-160100.2.1.x86_64
+libusb-1_0-0-1.0.28-160100.3.1.x86_64
+pinentry-1.3.2-160100.2.1.x86_64
+libssh-config-0.11.5-160100.5.1.noarch
+coreutils-9.6-160100.3.1.x86_64
+gpg2-2.5.5-160100.2.1.x86_64
+rpm-config-SUSE-20250328-160100.2.1.noarch
+rpm-4.20.1-160100.4.1.x86_64
+libopenssl3-3.5.0-160100.4.1.x86_64
+libgpgme11-1.24.3-160100.3.1.x86_64
+libsolv-tools-base-0.7.41-160100.1.1.x86_64
+libzck1-1.5.1-160100.3.1.x86_64
+libldap-2-2.6.13+157-160100.1.1.x86_64
+krb5-1.22.4-160100.1.1.x86_64
+libssh4-0.11.5-160100.5.1.x86_64
+libcurl4-8.22.0-160100.1.1.x86_64
+libzypp-17.38.19-160100.1.1.x86_64
+zypper-1.14.103-160100.1.1.x86_64
+aardvark-dns-1.17.1-160100.2.2.x86_64
+amazon-dracut-config-0.0.4-160100.2.1.noarch
+attr-2.6.0-160100.1.1.x86_64
+bash-completion-2.12.0-160100.2.1.noarch
+bc-1.07.1-160100.2.1.x86_64
+branding-SLE-16-160100.2.1.x86_64
+btrfsprogs-udev-rules-6.14-160100.2.2.noarch
+bubblewrap-0.11.2-160100.2.1.x86_64
+catatonit-0.2.0-160100.2.2.x86_64
+checkpolicy-3.11-160100.2.1.x86_64
+cloud-init-config-suse-25.1.3-160100.2.5.x86_64
+cpio-2.15-160100.4.1.x86_64
+cracklib-dict-small-2.9.11-160100.2.1.x86_64
+curl-8.22.0-160100.1.1.x86_64
+dbus-broker-block-restart-36-160100.2.1.noarch
+diffutils-3.12-160100.3.1.x86_64
+distribution-logos-branding-SLE-16-160100.2.1.noarch
+dmidecode-3.7-160100.4.1.x86_64
+dos2unix-7.5.4-160100.2.1.x86_64
+dosfstools-4.2-160100.2.1.x86_64
+envsubst-0.22.5-160100.2.1.x86_64
+file-magic-5.46-160100.2.1.noarch
+findutils-4.10.0-160100.2.1.x86_64
+glibc-i18ndata-2.40-160100.5.1.noarch
+glibc-locale-base-2.40-160100.5.1.x86_64
+grep-3.11-160100.2.1.x86_64
+gzip-1.14-160100.2.1.x86_64
+hostname-3.23-160100.2.1.x86_64
+keyutils-1.6.3-160100.2.1.x86_64
+libX11-data-1.8.12-160100.4.1.noarch
+libXau6-1.0.12-160100.2.1.x86_64
+libaio1-0.3.113-160100.2.1.x86_64
+libalternatives1-1.2+30.a5431e9-160100.2.1.x86_64
+libatasmart4-0.19-160100.2.1.x86_64
+libaudit1-4.0-160100.2.1.x86_64
+libavahi-common3-0.8-160100.2.1.x86_64
+libcap-ng0-0.8.5-160100.2.1.x86_64
+libcbor0_11-0.11.0-160100.2.1.x86_64
+libcontainers-default-policy-20260429-160100.2.1.noarch
+libcrypt1-4.4.38-160100.2.1.x86_64
+libctf-nobfd0-2.47-160100.2.1.x86_64
+libdevmapper1_03-2.03.38_1.02.212-160100.2.1.x86_64
+libdialog15-1.3-160100.2.1.x86_64
+libduktape207-2.7.0-160100.2.1.x86_64
+libeconf0-0.7.9-160100.2.1.x86_64
+libedit0-20210910.3.1-160100.2.1.x86_64
+libefivar1-39-160100.1.1.x86_64
+libelf1-0.192-160100.2.1.x86_64
+libestr0-0.1.11-160100.2.1.x86_64
+libevent-2_1-7-2.1.12-160100.2.1.x86_64
+libexpat1-2.10.0-160100.2.1.x86_64
+libext2fs2-1.47.0-160100.3.1.x86_64
+libfastjson4-1.2304.0-160100.2.1.x86_64
+libffi8-3.4.6-160100.2.1.x86_64
+libfreebl3-3.125.1-160100.1.1.x86_64
+libgdbm6-1.24-160100.2.1.x86_64
+libgmodule-2_0-0-2.84.4-160100.3.1.x86_64
+libgomp1-16.2.0+git9497-160100.3.1.x86_64
+libhidapi-hidraw0-0.14.0-160100.2.1.x86_64
+libinih0-58-160100.2.1.x86_64
+libjansson4-2.14-160100.2.1.x86_64
+libjson-c5-0.17-160100.2.1.x86_64
+libkbdfile1-2.9.0-160100.3.1.x86_64
+libkmod2-34.2-160100.2.1.x86_64
+liblastlog2-2-2.42.4-160100.1.1.x86_64
+libleancrypto1-1.7.2-160100.3.1.x86_64
+liblmdb-0_9_30-0.9.30-160100.2.1.x86_64
+libltdl7-2.4.7-160100.2.1.x86_64
+liblz1-1.15-160100.2.1.x86_64
+liblz4-1-1.10.0-160100.2.1.x86_64
+liblzo2-2-2.10-160100.2.1.x86_64
+libmd0-1.1.0-160100.2.1.x86_64
+libmnl0-1.0.5-160100.2.1.x86_64
+libmpdec4-4.0.1-160100.2.1.x86_64
+libmpfr6-4.2.1-160100.2.1.x86_64
+libndp0-1.8-160100.2.1.x86_64
+libnettle8-3.10.1-160100.2.1.x86_64
+libnfnetlink0-1.0.2-160100.2.1.x86_64
+libnfsidmap1-1.0-160100.3.1.x86_64
+libngtcp2-16-1.22.1-160100.2.1.x86_64
+libnl-config-3.11.0-160100.2.1.noarch
+libnss_usrfiles2-2.27.1-160100.2.1.x86_64
+libnuma1-2.0.19.27.gc9475de-160100.2.1.x86_64
+libonig5-6.9.8-160100.2.1.x86_64
+libparted-fs-resize0-3.8-160100.1.1.x86_64
+libpci3-3.13.0-160100.2.1.x86_64
+libpipeline1-1.5.8-160100.2.1.x86_64
+libpkgconf5-2.2.0-160100.2.1.x86_64
+libpng16-16-1.6.59-160100.1.1.x86_64
+libprotobuf-c1-1.5.1-160100.2.1.x86_64
+libqrencode4-4.1.1-160100.2.1.x86_64
+libseccomp2-2.6.1-160100.1.1.x86_64
+libsemanage-conf-3.11-160100.2.1.x86_64
+libsepol2-3.11-160100.2.1.x86_64
+libsframe3-2.47-160100.2.1.x86_64
+libslang2-2.3.3+git16.89d32bb-160100.2.1.x86_64
+libsmartcols1-2.42.4-160100.1.1.x86_64
+libsmi-0.4.8-160100.2.1.x86_64
+libsmi2-0.4.8-160100.2.1.x86_64
+libsnappy1-1.1.10-160100.2.1.x86_64
+libsystemd0-257.13-160100.4.1.x86_64
+libtalloc2-2.6.0-160100.1.1.x86_64
+libtasn1-6-4.21.0-160100.2.1.x86_64
+libtdb1-1.4.14-160100.2.1.x86_64
+libtextstyle0-0.22.5-160100.2.1.x86_64
+libtirpc-netconfig-1.3.6-160100.3.1.x86_64
+libtss2-mu0-4.1.0-160100.2.1.x86_64
+libtss2-rc0-4.1.0-160100.2.1.x86_64
+libtss2-tctildr0-4.1.0-160100.2.1.x86_64
+liburcu8-0.14.0-160100.2.1.x86_64
+libuuid1-2.42.4-160100.1.1.x86_64
+libwrap0-7.6-160100.2.1.x86_64
+libxml2-tools-2.13.8-160100.3.1.x86_64
+libxslt1-1.1.43-160100.2.1.x86_64
+libxtables12-1.8.11-160100.2.1.x86_64
+libxxhash0-0.8.3-160100.2.1.x86_64
+libyaml-0-2-0.2.5-160100.2.1.x86_64
+libzio1-1.09-160100.2.1.x86_64
+login_defs-4.20.5-160100.1.1.noarch
+man-pages-6.18-160100.2.1.noarch
+mdadm-4.5+44.gf732de3f-160100.2.1.x86_64
+mozilla-nspr-4.39-160100.1.1.x86_64
+ncurses-utils-6.5.20250531-160100.2.1.x86_64
+net-tools-3.14~alpha~git.20251212.7011617-160100.2.1.x86_64
+oath-toolkit-xml-2.6.11.12-160100.2.1.noarch
+openldap2_6-client-2.6.13+157-160100.1.1.x86_64
+openssh-common-10.3p1-160100.4.1.x86_64
+openssl-3.5.0-160100.2.1.noarch
+openssl-3-3.5.0-160100.4.1.x86_64
+permctl-1699_20260518-160100.2.1.x86_64
+pigz-2.8-160100.2.1.x86_64
+pkgconf-m4-2.2.0-160100.2.1.noarch
+psmisc-23.7-160100.2.2.x86_64
+pv-1.8.12-160100.2.1.x86_64
+registries-conf-suse-20260429-160100.2.1.noarch
+rpm-plugin-selinux-4.20.1-160100.4.1.x86_64
+sed-4.9-160100.2.1.x86_64
+shared-mime-info-2.4-160100.2.1.x86_64
+sqlite3-tcl-3.55.0-160100.1.1.x86_64
+suse-build-key-12.0-160100.3.1.noarch
+systemd-default-settings-branding-SLE-0.11-160100.1.1.noarch
+systemd-default-settings-0.11-160100.1.1.noarch
+systemd-presets-common-SUSE-15-160100.2.1.noarch
+systemd-rpm-macros-26-160100.2.1.noarch
+thin-provisioning-tools-1.1.0-160100.2.2.x86_64
+timezone-2026e-160100.1.1.x86_64
+vim-data-common-9.2.0957-160100.1.1.noarch
+wallpaper-branding-SLE-16-160100.2.1.noarch
+which-2.23-160100.2.1.x86_64
+xxd-9.2.0957-160100.1.1.x86_64
+xz-5.8.1-160100.2.1.x86_64
+zip-3.0-160100.2.1.x86_64
+zsh-5.9-160100.2.1.x86_64
+zstd-1.5.7-160100.3.1.x86_64
+cracklib-2.9.11-160100.2.1.x86_64
+libcrack2-2.9.11-160100.2.1.x86_64
+glibc-locale-2.40-160100.5.1.x86_64
+libxcb1-1.17.0-160100.2.1.x86_64
+alts-1.2+30.a5431e9-160100.2.1.x86_64
+libatasmart-utils-0.19-160100.2.1.x86_64
+libsubid6-4.20.5-160100.1.1.x86_64
+libauparse0-4.0-160100.2.1.x86_64
+perl-base-5.42.1-160100.2.1.x86_64
+libdevmapper-event1_03-2.03.38_1.02.212-160100.2.1.x86_64
+dialog-1.3-160100.2.1.x86_64
+libblkid1-2.42.4-160100.1.1.x86_64
+efibootmgr-18-160100.2.1.x86_64
+libdw1-0.192-160100.2.1.x86_64
+libbpf1-1.6.3-160100.2.1.x86_64
+libmetalink3-0.1.3-160100.2.1.x86_64
+liblognorm5-2.0.6-160100.2.1.x86_64
+libwayland-client0-1.24.0-160100.2.1.x86_64
+libp11-kit0-0.26.2-160100.3.1.x86_64
+libgobject-2_0-0-2.84.4-160100.3.1.x86_64
+libgdbm_compat4-1.24-160100.2.1.x86_64
+cyrus-sasl-2.1.28-160100.3.1.x86_64
+libfido2-1-1.15.0-160100.2.1.x86_64
+libnvme1-1.16.1+12.g6bc618ae-160100.1.1.x86_64
+libkfont0-2.9.0-160100.3.1.x86_64
+libkeymap1-2.9.0-160100.3.1.x86_64
+libmagic1-5.46-160100.2.1.x86_64
+libbsd0-0.11.7-160100.2.1.x86_64
+libnftnl11-1.2.9-160100.2.1.x86_64
+ethtool-6.14-160100.2.1.x86_64
+libbytesize1-2.10-160100.2.1.x86_64
+boost-license1_86_0-1.86.0-160100.2.1.noarch
+libhogweed6-3.10.1-160100.2.1.x86_64
+libnl3-200-3.11.0-160100.2.1.x86_64
+netcfg-11.6-160100.3.1.noarch
+libjq1-1.8.2-160100.3.1.x86_64
+pkgconf-2.2.0-160100.2.1.x86_64
+libfreetype6-2.14.3-160100.2.1.x86_64
+runc-1.4.3-160100.2.3.x86_64
+selinux-tools-3.11-160100.3.1.x86_64
+libsemanage2-3.11-160100.2.1.x86_64
+libnewt0_52-0.52.24-160100.2.1.x86_64
+libwtmpdb0-0.74.0+git20250509.272b109-160100.2.1.x86_64
+libproc2-1-4.0.5-160100.2.1.x86_64
+liblogging0-1.0.6-160100.2.1.x86_64
+coreutils-systemd-9.6-160100.3.1.x86_64
+conmon-2.2.1-160100.2.1.x86_64
+libtevent0-0.17.1-160100.3.1.x86_64
+gettext-runtime-0.22.5-160100.2.1.x86_64
+libtirpc3-1.3.6-160100.3.1.x86_64
+libtss2-sys1-4.1.0-160100.2.1.x86_64
+python313-base-3.13.13-160100.2.1.x86_64
+python3-base-3.13.13-160100.2.1.x86_64
+gptfdisk-1.0.10-160100.2.1.x86_64
+libxmlsec1-1-1.2.41-160100.2.1.x86_64
+libexslt0-1.1.43-160100.2.1.x86_64
+mozilla-nss-certs-3.125.1-160100.1.1.x86_64
+liboath0-2.6.11.12-160100.2.1.x86_64
+mokutil-0.7.2-160100.2.1.x86_64
+permissions-config-1699_20260518-160100.2.1.noarch
+libcontainers-common-20260429-160100.2.1.noarch
+tcl-8.6.15-160100.2.1.x86_64
+systemd-presets-branding-SLE-15.1-160100.2.1.noarch
+tar-1.35-160100.4.1.x86_64
+libpwquality1-1.4.5-160100.2.1.x86_64
+libX11-6-1.8.12-160100.4.1.x86_64
+libctf0-2.47-160100.2.1.x86_64
+binutils-2.47-160100.2.1.x86_64
+groff-1.23.0-160100.2.1.x86_64
+soelim-common-1.23.0-160100.2.1.noarch
+device-mapper-2.03.38_1.02.212-160100.2.1.x86_64
+ssh-pairing-0.3-160100.2.1.x86_64
+libparted2-3.8-160100.1.1.x86_64
+libmount1-2.42.4-160100.1.1.x86_64
+liblvm2cmd2_03-2.03.38-160100.2.1.x86_64
+libfdisk1-2.42.4-160100.1.1.x86_64
+e2fsprogs-1.47.0-160100.3.1.x86_64
+strace-7.1-160100.2.1.x86_64
+makedumpfile-1.7.7-160100.2.1.x86_64
+libasm1-0.192-160100.2.1.x86_64
+iproute2-6.12-160100.2.1.x86_64
+p11-kit-0.26.2-160100.3.1.x86_64
+p11-kit-tools-0.26.2-160100.3.1.x86_64
+typelib-1_0-GLib-2_0-2.84.4-160100.3.1.x86_64
+libgudev-1_0-0-238-160100.2.1.x86_64
+libgirepository-2_0-0-2.84.4-160100.3.1.x86_64
+libatk-1_0-0-2.58.9-160100.1.1.x86_64
+girepository-1_0-1.84.0-160100.2.1.x86_64
+libgirepository-1_0-1-1.84.0-160100.2.1.x86_64
+perl-5.42.1-160100.2.1.x86_64
+cyrus-sasl-plain-2.1.28-160100.3.1.x86_64
+cyrus-sasl-gssapi-2.1.28-160100.3.1.x86_64
+cyrus-sasl-digestmd5-2.1.28-160100.3.1.x86_64
+openssh-clients-10.3p1-160100.4.1.x86_64
+librpmbuild10-4.20.1-160100.4.1.x86_64
+file-5.46-160100.2.1.x86_64
+netcat-openbsd-1.229-160100.2.1.x86_64
+libnftables1-1.1.3-160100.2.1.x86_64
+tcsh-6.24.15-160100.2.1.x86_64
+libgnutls30-3.8.10-160100.3.1.x86_64
+xtables-plugins-1.8.11-160100.2.1.x86_64
+libcares2-1.34.9-160100.1.1.x86_64
+jq-1.8.2-160100.3.1.x86_64
+pkgconf-pkg-config-2.2.0-160100.2.1.x86_64
+procps-4.0.5-160100.2.1.x86_64
+libldb2-4.23.15+git.557.597ad248d1e-160100.1.1.x86_64
+libtss2-esys0-4.1.0-160100.2.1.x86_64
+xfsprogs-6.19.0-160100.2.1.x86_64
+libpython3_13-1_0-3.13.13-160100.2.1.x86_64
+libpskc0-2.6.11.12-160100.2.1.x86_64
+mozilla-nss-3.125.1-160100.1.1.x86_64
+libsoftokn3-3.125.1-160100.1.1.x86_64
+permissions-1699_20260518-160100.2.1.x86_64
+expect-5.45.4-160100.2.1.x86_64
+libpwquality-tools-1.4.5-160100.2.1.x86_64
+libXext6-1.3.6-160100.2.1.x86_64
+crash-9.0.2-160100.2.10.x86_64
+libcryptsetup12-2.8.4-160100.3.1.x86_64
+parted-3.8-160100.1.1.x86_64
+elfutils-0.192-160100.2.1.x86_64
+ca-certificates-2+git20260203.5937e9f-160100.2.1.noarch
+ca-certificates-mozilla-2.92-160100.1.1.noarch
+typelib-1_0-GObject-2_0-2.84.4-160100.3.1.x86_64
+typelib-1_0-GModule-2_0-2.84.4-160100.3.1.x86_64
+vim-9.2.0957-160100.1.1.x86_64
+supportutils-3.2.14.2-160100.2.1.noarch
+less-668-160100.2.1.x86_64
+nftables-1.1.3-160100.2.1.x86_64
+libngtcp2_crypto_gnutls8-1.22.1-160100.2.1.x86_64
+iptables-1.8.11-160100.2.1.x86_64
+hwdata-0.406-160100.2.1.noarch
+python313-3.13.13-160100.2.1.x86_64
+oath-toolkit-2.6.11.12-160100.2.1.x86_64
+pam-1.7.2+git12-160100.2.1.x86_64
+iputils-20240905-160100.2.1.x86_64
+fping-5.2-160100.2.1.x86_64
+libXtst6-1.2.5-160100.3.1.x86_64
+libXi6-1.8.2-160100.3.1.x86_64
+cryptsetup-2.8.4-160100.3.1.x86_64
+supportutils-plugin-suse-public-cloud-1.0.9-160100.2.1.noarch
+pciutils-3.13.0-160100.2.1.x86_64
+python313-zypp-plugin-0.6.6-160100.2.1.noarch
+python313-urllib3-2.5.0-160100.4.1.noarch
+python313-typing_extensions-4.13.2-160100.2.1.noarch
+python313-toml-0.10.2-160100.2.1.noarch
+python313-six-1.17.0-160100.2.1.noarch
+python313-setuptools-80.9.0-160100.3.1.noarch
+python313-semanage-3.11-160100.2.1.x86_64
+python313-selinux-3.11-160100.3.1.x86_64
+python313-rpm-4.20.1-160100.4.1.x86_64
+python313-pyserial-3.5-160100.2.1.noarch
+python313-pycparser-2.22-160100.2.1.noarch
+python313-pyasn1-0.6.1-160100.3.1.noarch
+python313-ply-3.11-160100.2.1.noarch
+python313-maturin-1.8.7-160100.3.1.x86_64
+python313-jsonpointer-3.0.0-160100.2.1.noarch
+python313-idna-3.10-160100.2.1.noarch
+python313-extras-1.0.0-160100.2.1.noarch
+python313-docutils-0.21.2-160100.2.1.noarch
+python313-cssselect-1.3.0-160100.2.1.noarch
+python313-configobj-5.0.9-160100.3.1.noarch
+python313-colorama-0.4.6-160100.2.1.noarch
+python313-charset-normalizer-3.4.2-160100.2.1.noarch
+python313-certifi-2026.10.23-160100.1.1.noarch
+python313-blinker-1.9.0-160100.2.1.noarch
+python313-bcrypt-4.3.0-160100.2.2.x86_64
+python313-attrs-24.3.0-160100.2.1.noarch
+python313-PyYAML-6.0.2-160100.2.1.x86_64
+python313-MarkupSafe-3.0.2-160100.2.1.x86_64
+python313-M2Crypto-0.51.0-160100.1.1.x86_64
+python3-audit-4.0-160100.2.1.x86_64
+python-ec2metadata-5.0.0-160100.2.1.noarch
+cockpit-bridge-365-160100.2.1.noarch
+util-linux-2.42.4-160100.1.1.x86_64
+sudo-1.9.17p1-160100.3.1.x86_64
+shadow-pw-mgmt-4.20.5-160100.1.1.x86_64
+shadow-4.20.5-160100.1.1.x86_64
+pam_oath-2.6.11.12-160100.2.1.x86_64
+pam-extra-1.7.2+git12-160100.2.3.x86_64
+krb5-client-1.22.4-160100.1.1.x86_64
+kbd-2.9.0-160100.3.1.x86_64
+python313-python-dateutil-2.9.0.post0-160100.2.1.noarch
+python313-setools-4.7.1-160100.2.1.x86_64
+python313-cffi-1.17.1-160100.2.1.x86_64
+python313-rsa-4.9.1-160100.2.1.noarch
+python313-jmespath-1.0.1-160100.2.1.noarch
+python313-rpds-py-0.22.3-160100.2.2.x86_64
+python313-jsonpatch-1.33-160100.2.1.noarch
+python313-libxml2-2.13.8-160100.3.1.x86_64
+python313-lxml-5.4.0-160100.2.1.x86_64
+python313-Jinja2-3.1.6-160100.2.1.x86_64
+cockpit-repos-4.8-160100.2.1.noarch
+update-bootloader-1.28-160100.2.1.x86_64
+policycoreutils-3.11-160100.3.1.x86_64
+libfuse3-3-3.16.2-160100.2.1.x86_64
+fuse3-3.16.2-160100.2.1.x86_64
+growpart-0.33-160100.2.1.noarch
+sysuser-shadow-3.3-160100.2.1.noarch
+pam-config-2.13+git.20250715-160100.2.1.x86_64
+python313-cryptography-44.0.3-160100.2.3.x86_64
+python313-referencing-0.36.2-160100.2.1.noarch
+python313-policycoreutils-3.11-160100.3.1.noarch
+grub2-common-2.14-160100.5.1.x86_64
+fuse-overlayfs-1.15-160100.4.1.x86_64
+system-user-tss-20170617-160100.2.1.noarch
+system-user-nobody-20170617-160100.2.1.noarch
+system-user-man-20170617-160100.2.1.noarch
+system-user-mail-20170617-160100.2.1.noarch
+system-user-lp-20170617-160100.2.1.noarch
+system-group-kvm-20170617-160100.2.1.noarch
+system-group-hardware-20170617-160100.2.1.noarch
+system-group-audit-4.0-160100.2.1.noarch
+dhcpcd-10.5.2-160100.1.1.x86_64
+dbus-1-common-1.14.10-160100.2.1.noarch
+wtmpdb-0.74.0+git20250509.272b109-160100.2.1.x86_64
+python313-requests-2.32.4-160100.2.1.noarch
+python313-passlib-1.7.4-160100.2.1.noarch
+python313-PyJWT-2.12.1-160100.3.1.noarch
+python313-jsonschema-specifications-2024.10.1-160100.2.1.noarch
+policycoreutils-python-utils-3.11-160100.3.1.noarch
+grub2-x86_64-efi-2.14-160100.5.1.noarch
+grub2-i386-pc-2.14-160100.5.1.noarch
+libtss2-fapi-common-4.1.0-160100.2.1.x86_64
+man-2.13.1-160100.2.1.x86_64
+libdbus-1-3-1.14.10-160100.2.1.x86_64
+python313-oauthlib-3.2.2-160100.3.1.noarch
+python313-jsonschema-4.24.0-160100.2.1.noarch
+shim-16.1-160100.3.1.x86_64
+grub2-2.14-160100.5.1.x86_64
+libtss2-fapi1-4.1.0-160100.2.1.x86_64
+quota-4.09-160100.2.1.x86_64
+libpcap1-1.10.7-160100.1.1.x86_64
+libnvme-mi1-1.16.1+12.g6bc618ae-160100.1.1.x86_64
+libavahi-client3-0.8-160100.2.1.x86_64
+dbus-1-tools-1.14.10-160100.2.1.x86_64
+grub2-snapper-plugin-2.14-160100.5.1.noarch
+grub2-branding-SLE-16-160100.2.1.noarch
+tpm2.0-tools-5.7-160100.2.1.x86_64
+tcpdump-4.99.6-160100.2.1.x86_64
+samba-client-libs-4.23.15+git.557.597ad248d1e-160100.1.1.x86_64
+samba-ad-dc-libs-4.23.15+git.557.597ad248d1e-160100.1.1.x86_64
+samba-libs-4.23.15+git.557.597ad248d1e-160100.1.1.x86_64
+wb-cifs-idmap-plugin-7.7-160100.3.1.x86_64
+cifs-utils-7.7-160100.3.1.x86_64
+SLES-release-16.1-160100.17.1.x86_64
+patterns-base-minimal_base-20241218-160100.3.1.x86_64
+logrotate-3.22.0-160100.2.1.x86_64
+aaa_base-84.87+git20260610.3b5a868c-160100.2.1.x86_64
+systemd-257.13-160100.4.1.x86_64
+dbus-broker-36-160100.2.1.x86_64
+dbus-1-1.14.10-160100.2.1.x86_64
+gio-branding-SLE-16-160100.2.1.noarch
+libgio-2_0-0-2.84.4-160100.3.1.x86_64
+glib2-tools-2.84.4-160100.3.1.x86_64
+libpolkit-agent-1-0-127-160100.2.1.x86_64
+libpolkit-gobject-1-0-127-160100.2.1.x86_64
+polkit-127-160100.2.1.x86_64
+util-linux-systemd-2.42.4-160100.1.1.x86_64
+suse-module-tools-16.1.6-160100.2.1.x86_64
+kmod-34.2-160100.2.1.x86_64
+udev-257.13-160100.4.1.x86_64
+selinux-autorelabel-4.0+git24-160100.2.1.x86_64
+wpa_supplicant-2.11-160100.4.1.x86_64
+typelib-1_0-Gio-2_0-2.84.4-160100.3.1.x86_64
+syslog-service-2.0-160100.2.1.noarch
+rsyslog-8.2608.0-160100.1.1.x86_64
+suseconnect-ng-1.23.0-160100.2.2.x86_64
+screen-4.9.1-160100.2.1.x86_64
+rsync-3.4.1-160100.2.1.x86_64
+rpcbind-1.2.9-160100.3.1.x86_64
+python313-systemd-235-160100.2.1.x86_64
+polkit-default-privs-1550+20261120.58e827e-160100.1.1.noarch
+nvme-cli-2.16+2.g881f14769-160100.2.1.x86_64
+live-langset-data-3.0-160100.2.1.noarch
+libudisks2-0-2.11.1-160100.3.1.x86_64
+libpxbackend-1_0-0.5.9-160100.2.1.x86_64
+libpackagekit-glib2-18-1.3.6-160100.4.1.x86_64
+libnm0-1.54.3-160100.3.1.x86_64
+libjson-glib-1_0-0-1.10.6-160100.3.1.x86_64
+libbd_utils3-3.5.0-160100.3.1.x86_64
+libatspi0-2.58.9-160100.1.1.x86_64
+irqbalance-1.9.5.3.git+48ab93a-160100.2.1.x86_64
+cyrus-sasl-saslauthd-2.1.28-160100.3.1.x86_64
+chrony-pool-suse-4.8-160100.3.1.noarch
+chrony-4.8-160100.3.1.x86_64
+gawk-5.3.2-160100.2.1.x86_64
+btrfsprogs-6.14-160100.2.2.x86_64
+audit-rules-4.0-160100.2.1.x86_64
+audit-4.0-160100.2.1.x86_64
+aaa_base-extras-84.87+git20260610.3b5a868c-160100.2.1.x86_64
+python313-gobject-3.52.3-160100.2.1.x86_64
+cloud-regionsrv-client-11.0.3-160100.2.1.noarch
+cloud-regionsrv-client-plugin-ec2-2.0.0-160100.2.1.noarch
+flake-pilot-3.2.19-160100.1.1.x86_64
+nfs-client-2.8.6-160100.3.1.x86_64
+libproxy1-0.5.9-160100.2.1.x86_64
+PackageKit-branding-upstream-1.3.6-160100.4.1.noarch
+NetworkManager-branding-SLE-42.1-160100.2.1.noarch
+NetworkManager-1.54.3-160100.3.1.x86_64
+libblockdev3-3.5.0-160100.3.1.x86_64
+libbd_swap3-3.5.0-160100.3.1.x86_64
+libbd_smart3-3.5.0-160100.3.1.x86_64
+libbd_part3-3.5.0-160100.3.1.x86_64
+libbd_nvme3-3.5.0-160100.3.1.x86_64
+libbd_mdraid3-3.5.0-160100.3.1.x86_64
+libbd_loop3-3.5.0-160100.3.1.x86_64
+libbd_fs3-3.5.0-160100.3.1.x86_64
+libbd_crypto3-3.5.0-160100.3.1.x86_64
+libbd_btrfs3-3.5.0-160100.3.1.x86_64
+typelib-1_0-Atspi-2_0-2.58.9-160100.1.1.x86_64
+libatk-bridge-2_0-0-2.58.9-160100.1.1.x86_64
+selinux-policy-20260826+git24.d5a0052bb-160100.1.1.noarch
+selinux-policy-targeted-20260826+git24.d5a0052bb-160100.1.1.noarch
+container-selinux-2.250.0-160100.2.5.noarch
+openssh-server-10.3p1-160100.4.1.x86_64
+dracut-059+suse.737.g3b2043e31-160100.1.5.x86_64
+python313-dbus-python-1.3.2-160100.2.1.x86_64
+python313-dasbus-1.7-160100.2.1.noarch
+python-instance-billing-flavor-check-1.0.2-160100.2.1.x86_64
+flake-pilot-bubblewrap-3.2.19-160100.1.1.x86_64
+wget-1.25.0-160100.4.1.x86_64
+PackageKit-backend-zypp-1.3.6-160100.4.1.x86_64
+PackageKit-1.3.6-160100.4.1.x86_64
+NetworkManager-tui-1.54.3-160100.3.1.x86_64
+libudisks2-0_btrfs-2.11.1-160100.3.1.x86_64
+at-spi2-core-2.58.9-160100.1.1.x86_64
+patterns-base-selinux-20241218-160100.3.1.x86_64
+passt-20260612.a9c61ff-160100.2.7.x86_64
+passt-selinux-20260612.a9c61ff-160100.2.7.noarch
+cockpit-ws-selinux-365-160100.2.1.x86_64
+openssh-10.3p1-160100.4.1.x86_64
+suse-module-tools-scriptlets-16.1.6-160100.2.1.x86_64
+lvm2-2.03.38-160100.2.1.x86_64
+kexec-tools-2.0.32+git15.g677dd2f-160100.2.1.x86_64
+cloud-netconfig-ec2-1.20-160100.2.1.noarch
+setroubleshoot-plugins-3.3.15-160100.2.1.noarch
+setroubleshoot-server-3.3.35-160100.2.1.x86_64
+cockpit-packages-5-160100.2.1.noarch
+jeos-firstboot-1.5.14-160100.1.1.noarch
+cockpit-ws-365-160100.2.1.x86_64
+cloud-init-25.1.3-160100.2.5.x86_64
+kernel-default-6.12.0-160100.10.1.x86_64
+libbd_lvm3-3.5.0-160100.3.1.x86_64
+dracut-kiwi-lib-10.2.33-160100.3.1.x86_64
+kdump-2.1.10-160100.1.1.x86_64
+cockpit-system-365-160100.2.1.noarch
+nfs-kernel-server-2.8.6-160100.3.1.x86_64
+netavark-1.17.2-160100.2.2.x86_64
+libudisks2-0_lvm2-2.11.1-160100.3.1.x86_64
+libblockdev-3.5.0-160100.3.1.x86_64
+dracut-kiwi-oem-repart-10.2.33-160100.3.1.x86_64
+cockpit-selinux-365-160100.2.1.noarch
+cockpit-networkmanager-365-160100.2.1.noarch
+podman-5.8.2-160100.2.3.x86_64
+udisks2-2.11.1-160100.3.1.x86_64
+flake-pilot-podman-3.2.19-160100.1.1.x86_64
+cockpit-podman-128-160100.2.1.noarch
+cockpit-storaged-365-160100.2.1.noarch
+cockpit-365-160100.2.1.x86_64
+aws-cli-image-0.1.3-5.100.x86_64
+aws-sdk-image-0.1.8-7.52.x86_64
+aws-cli-cmd-2.1.0-160100.1.1.noarch
+gpg-pubkey-09d9ea69-68595a8c
+gpg-pubkey-d588dc46-63c939db
+gpg-pubkey-3fa1d6ce-67c856ee
+gpg-pubkey-50a3dd1c-50f35137
+gpg-pubkey-73f03759-626bd414
+7vsDA-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'cat /proc/cpuinfo | tee /var/tmp/instance_overview/cpuinfo.txt'; echo vRfrm-$?-
+processor	: 0
+vendor_id	: AuthenticAMD
+cpu family	: 23
+model		: 1
+model name	: AMD EPYC 7571
+stepping	: 2
+microcode	: 0x8001279
+cpu MHz		: 2199.994
+cache size	: 512 KB
+physical id	: 0
+siblings	: 2
+core id		: 0
+cpu cores	: 1
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 rdseed adx smap clflushopt sha_ni xsaveopt xsavec xgetbv1 clzero xsaveerptr arat npt nrip_save
+bugs		: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass retbleed smt_rsb srso div0 spectre_v2_user
+bogomips	: 4399.98
+TLB size	: 2560 4K pages
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 48 bits physical, 48 bits virtual
+power management:
+
+processor	: 1
+vendor_id	: AuthenticAMD
+cpu family	: 23
+model		: 1
+model name	: AMD EPYC 7571
+stepping	: 2
+microcode	: 0x8001279
+cpu MHz		: 2199.994
+cache size	: 512 KB
+physical id	: 0
+siblings	: 2
+core id		: 0
+cpu cores	: 1
+apicid		: 1
+initial apicid	: 1
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch topoext vmmcall fsgsbase bmi1 avx2 smep bmi2 rdseed adx smap clflushopt sha_ni xsaveopt xsavec xgetbv1 clzero xsaveerptr arat npt nrip_save
+bugs		: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass retbleed smt_rsb srso div0 spectre_v2_user
+bogomips	: 4399.98
+TLB size	: 2560 4K pages
+clflush size	: 64
+cache_alignment	: 64
+address sizes	: 48 bits physical, 48 bits virtual
+power management:
+
+vRfrm-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'cat /proc/meminfo | tee /var/tmp/instance_overview/meminfo.txt'; echo NE7VE-$?-
+MemTotal:        8032256 kB
+MemFree:         7330932 kB
+MemAvailable:    7519252 kB
+Buffers:            1100 kB
+Cached:           373536 kB
+SwapCached:            0 kB
+Active:           266896 kB
+Inactive:         185260 kB
+Active(anon):        416 kB
+Inactive(anon):    79584 kB
+Active(file):     266480 kB
+Inactive(file):   105676 kB
+Unevictable:        1876 kB
+Mlocked:               0 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+Zswap:                 0 kB
+Zswapped:              0 kB
+Dirty:             20112 kB
+Writeback:             0 kB
+AnonPages:         77176 kB
+Mapped:            53448 kB
+Shmem:              2468 kB
+KReclaimable:      73292 kB
+Slab:             122076 kB
+SReclaimable:      73292 kB
+SUnreclaim:        48784 kB
+KernelStack:        2096 kB
+PageTables:         1816 kB
+SecPageTables:         0 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:     4016128 kB
+Committed_AS:     201072 kB
+VmallocTotal:   34359738367 kB
+VmallocUsed:       15212 kB
+VmallocChunk:          0 kB
+Percpu:              720 kB
+HardwareCorrupted:     0 kB
+AnonHugePages:     14336 kB
+ShmemHugePages:        0 kB
+ShmemPmdMapped:        0 kB
+FileHugePages:     20480 kB
+FilePmdMapped:      8192 kB
+CmaTotal:              0 kB
+CmaFree:               0 kB
+Unaccepted:            0 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+Hugetlb:               0 kB
+DirectMap4k:      106928 kB
+DirectMap2M:     5033984 kB
+DirectMap1G:     3145728 kB
+NE7VE-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'uname -a | tee /var/tmp/instance_overview/uname.txt'; echo mpHwq-$?-
+Linux ip-10-11-10-53 6.12.0-160100.10-default #1 SMP PREEMPT_DYNAMIC Tue Dec  1 00:02:27 UTC 2026 (9eb689d) x86_64 x86_64 x86_64 GNU/Linux
+mpHwq-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'tar -czf /var/tmp/instance_overview.tar.gz -C /var/tmp instance_overview'; echo OEeNz-$?-
+OEeNz-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.CMX3RfjkIt
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:/var/tmp/instance_overview.tar.gz" "/tmp/tmp.CMX3RfjkIt/instance_overview.tar.gz"; echo DzHlJ-$?-
+instance_overview.tar.gz                                                                                                                                                                                                                                                                                                                                                                                                                                                                        0%    0     0.0KB/s   --:-- ETAinstance_overview.tar.gz                                                                                                                                                                                                                                                                                                                                                                                                                                                                      100% 7893   144.3KB/s   00:00    
+DzHlJ-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.CMX3RfjkIt/instance_overview.tar.gz --form upname=instance_overview-instance_overview.tar.gz --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/instance_overview.tar.gz; echo GuA0E-$?-
+OK: instance_overview-instance_overview.tar.gz
+GuA0E-0-
+# _OANM=1; test -d '/tmp/tmp.CMX3RfjkIt' && rm -rf '/tmp/tmp.CMX3RfjkIt'; echo zY4eL-$?-
+zY4eL-0-
+# _OANM=1; systemctl --no-pager restart getty@tty2.service getty@tty3.service getty@tty4.service getty@tty5.service; echo 7wh5P-$?-
+7wh5P-0-
+# ssh -E /var/tmp/ssh_sut.log -t sut
+ip-10-11-10-53:~ # _OANM=1; test -e /dev/sshserial; echo 5m8b7-$?-
+5m8b7-0-
+ip-10-11-10-53:~ # _OANM=1; test $(id -un) == "root"; echo r6eZo-$?-
+r6eZo-0-
+ip-10-11-10-53:~ # _OANM=1; zypper -n in selinux-tools | cat; ( exit ${PIPESTATUS[0]} ); echo nlqYk-$?-
+Refreshing service 'SUSE_Linux_Enterprise_Server_x86_64'.
+Loading repository data...
+Reading installed packages...
+'selinux-tools' is already installed.
+No update candidate for 'selinux-tools-3.11-160100.3.1.x86_64'. The highest available version is already installed.
+Resolving package dependencies...
+Nothing to do.
+nlqYk-0-
+ip-10-11-10-53:~ # _OANM=1; selinuxenabled; echo z6sLo-$?-
+z6sLo-0-
+ip-10-11-10-53:~ # cat > /tmp/scriptBebQz.sh << 'EOT_BebQz'; echo BebQz-$?-
+> getenforce
+> EOT_BebQz
+BebQz-0-
+ip-10-11-10-53:~ # _OANM=1; echo BebQz; bash -oe pipefail /tmp/scriptBebQz.sh ; echo SCRIPT_FINISHEDBebQz-$?-
+BebQz
+Enforcing
+SCRIPT_FINISHEDBebQz-0-
+ip-10-11-10-53:~ # cat > /tmp/scriptRatK1.sh << 'EOT_RatK1'; echo RatK1-$?-
+> ! ausearch -m avc
+> EOT_RatK1
+RatK1-0-
+ip-10-11-10-53:~ # _OANM=1; echo RatK1; bash -oe pipefail /tmp/scriptRatK1.sh ; echo SCRIPT_FINISHEDRatK1-$?-
+RatK1
+<no matches>
+SCRIPT_FINISHEDRatK1-0-
+ip-10-11-10-53:~ # _OANM=1; cd; echo SYy2c-$?-
+SYy2c-0-
+ip-10-11-10-53:~ # _OANM=1; test -d /sys/fs/selinux; echo 0TMpX-$?-
+0TMpX-0-
+ip-10-11-10-53:~ # cat > /tmp/scriptcRlTo.sh << 'EOT_cRlTo'; echo cRlTo-$?-
+> ausearch -m avc,user_avc,selinux_err,user_selinux_err -r
+> EOT_cRlTo
+cRlTo-0-
+ip-10-11-10-53:~ # _OANM=1; echo cRlTo; bash -oe pipefail /tmp/scriptcRlTo.sh ; echo SCRIPT_FINISHEDcRlTo-$?-
+cRlTo
+SCRIPT_FINISHEDcRlTo-1-
+ip-10-11-10-53:~ # clear
+ip-10-11-10-53:~ # Shared connection to 79.125.77.71 closed.
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'rpm -qa | LC_ALL=C sort > /tmp/sut_packages.txt'; echo rHgG0-$?-
+rHgG0-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.IwP9VXc7XO
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:/tmp/sut_packages.txt" "/tmp/tmp.IwP9VXc7XO/sut_packages.txt"; echo C4qI2-$?-
+sut_packages.txt                                                                                                                                                                                                                                                                                                                                                                                                                                                                                0%    0     0.0KB/s   --:-- ETAsut_packages.txt                                                                                                                                                                                                                                                                                                                                                                                                                                                                              100%   22KB 280.3KB/s   00:00    
+C4qI2-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.IwP9VXc7XO/sut_packages.txt --form upname=sut_packages.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/sut_packages.txt; echo BqJn5-$?-
+OK: sut_packages.txt
+BqJn5-0-
+# _OANM=1; test -d '/tmp/tmp.IwP9VXc7XO' && rm -rf '/tmp/tmp.IwP9VXc7XO'; echo ZTroS-$?-
+ZTroS-0-
+# _OANM=1; sudo chmod a+r /var/tmp/ssh_sut.log; echo QdG2r-$?-
+QdG2r-0-
+# _OANM=1; curl --form upload=@/var/tmp/ssh_sut.log --form upname=ssh_sut.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/ssh_sut.log; echo bEzFM-$?-
+OK: ssh_sut.txt
+bEzFM-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo chmod a+r /var/log/cloudregister'; echo JnNZA-$?-
+JnNZA-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.wtSZpX6TKb
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:/var/log/cloudregister" "/tmp/tmp.wtSZpX6TKb/cloudregister"; echo 86_hV-$?-
+cloudregister                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   0%    0     0.0KB/s   --:-- ETAcloudregister                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 100%   10KB 193.4KB/s   00:00    
+86_hV-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.wtSZpX6TKb/cloudregister --form upname=/var/log/cloudregister.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/cloudregister; echo kNWPX-$?-
+OK: cloudregister.txt
+kNWPX-0-
+# _OANM=1; test -d '/tmp/tmp.wtSZpX6TKb' && rm -rf '/tmp/tmp.wtSZpX6TKb'; echo eknCF-$?-
+eknCF-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo chmod a+r /etc/hosts'; echo w4yWV-$?-
+w4yWV-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.gVQfMMz6db
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:/etc/hosts" "/tmp/tmp.gVQfMMz6db/hosts"; echo rqgwM-$?-
+hosts                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           0%    0     0.0KB/s   --:-- ETAhosts                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         100%  826    15.1KB/s   00:00    
+rqgwM-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.gVQfMMz6db/hosts --form upname=/etc/hosts.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/hosts; echo 2BuNT-$?-
+OK: hosts.txt
+2BuNT-0-
+# _OANM=1; test -d '/tmp/tmp.gVQfMMz6db' && rm -rf '/tmp/tmp.gVQfMMz6db'; echo 52Ybg-$?-
+52Ybg-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo chmod a+r /var/log/zypper.log'; echo Tf1S7-$?-
+Tf1S7-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.I8hzqvAEzn
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:/var/log/zypper.log" "/tmp/tmp.I8hzqvAEzn/zypper.log"; echo xECBt-$?-
+zypper.log                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      0%    0     0.0KB/s   --:-- ETAzypper.log                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    100% 4333KB   6.7MB/s   00:00    
+xECBt-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.I8hzqvAEzn/zypper.log --form upname=/var/log/zypper.log.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/zypper.log; echo zI4k7-$?-
+OK: zypper.log.txt
+zI4k7-0-
+# _OANM=1; test -d '/tmp/tmp.I8hzqvAEzn' && rm -rf '/tmp/tmp.I8hzqvAEzn'; echo ~gLGS-$?-
+~gLGS-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo chmod a+r /etc/zypp/credentials.d/SCCcredentials'; echo gu90i-$?-
+gu90i-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.J2OoCl8fJy
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 90 scp  "ec2-user@79.125.77.71:/etc/zypp/credentials.d/SCCcredentials" "/tmp/tmp.J2OoCl8fJy/SCCcredentials"; echo wYeUF-$?-
+SCCcredentials                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  0%    0     0.0KB/s   --:-- ETASCCcredentials                                                                                                                                                                                                                                                                                                                                                                                                                                                                                100%   58     1.1KB/s   00:00    
+wYeUF-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.J2OoCl8fJy/SCCcredentials --form upname=/etc/zypp/credentials.d/SCCcredentials.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/SCCcredentials; echo q1e6p-$?-
+OK: SCCcredentials.txt
+q1e6p-0-
+# _OANM=1; test -d '/tmp/tmp.J2OoCl8fJy' && rm -rf '/tmp/tmp.J2OoCl8fJy'; echo th8AH-$?-
+th8AH-0-
+# _OANM=1; timeout --foreground -k 10s 90 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo -s command -v supportconfig'; echo jGKvu-$?-
+/usr/sbin/supportconfig
+jGKvu-0-
+# _OANM=1; timeout --foreground -k 10s 600 ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'echo | sudo supportconfig -R /var/tmp -B supportconfig -x AUDIT > /var/tmp/scc_supportconfig.txt 2>&1'; echo QBjOh-$?-
+QBjOh-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.FXSN9dJ9Jo
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 180 scp  "ec2-user@79.125.77.71:/var/tmp/scc_supportconfig.txt" "/tmp/tmp.FXSN9dJ9Jo/scc_supportconfig.txt"; echo m7rnw-$?-
+scc_supportconfig.txt                                                                                                                                                                                                                                                                                                                                                                                                                                                                           0%    0     0.0KB/s   --:-- ETAscc_supportconfig.txt                                                                                                                                                                                                                                                                                                                                                                                                                                                                         100% 4956    91.1KB/s   00:00    
+m7rnw-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.FXSN9dJ9Jo/scc_supportconfig.txt --form upname=destroy-scc_supportconfig.txt --max-time 180 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/scc_supportconfig.txt; echo L~0Al-$?-
+OK: destroy-scc_supportconfig.txt
+L~0Al-0-
+# _OANM=1; test -d '/tmp/tmp.FXSN9dJ9Jo' && rm -rf '/tmp/tmp.FXSN9dJ9Jo'; echo xm5Dj-$?-
+xm5Dj-0-
+# _OANM=1; ssh -E /var/tmp/ssh_sut.log  "ec2-user@79.125.77.71" -- $'sudo chmod 0644 /var/tmp/scc_supportconfig.txz'; echo y9enE-$?-
+y9enE-0-
+# cat > /tmp/scriptGpvCa.sh << 'EOT_GpvCa'; echo GpvCa-$?-
+> timeout --foreground 27 mktemp -d
+> EOT_GpvCa
+GpvCa-0-
+# _OANM=1; echo GpvCa; bash -oe pipefail /tmp/scriptGpvCa.sh ; echo SCRIPT_FINISHEDGpvCa-$?-
+GpvCa
+/tmp/tmp.WJq90oqoN8
+SCRIPT_FINISHEDGpvCa-0-
+# _OANM=1; timeout --foreground -k 10s 180 scp  "ec2-user@79.125.77.71:/var/tmp/scc_supportconfig.txz" "/tmp/tmp.WJq90oqoN8/scc_supportconfig.txz"; echo 5q8yN-$?-
+scc_supportconfig.txz                                                                                                                                                                                                                                                                                                                                                                                                                                                                           0%    0     0.0KB/s   --:-- ETAscc_supportconfig.txz                                                                                                                                                                                                                                                                                                                                                                                                                                                                         100%  813KB   3.3MB/s   00:00    
+5q8yN-0-
+# _OANM=1; curl --form upload=@/tmp/tmp.WJq90oqoN8/scc_supportconfig.txz --form upname=destroy-scc_supportconfig.txz --max-time 180 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/scc_supportconfig.txz; echo FfjIt-$?-
+OK: destroy-scc_supportconfig.txz
+FfjIt-0-
+# _OANM=1; test -d '/tmp/tmp.WJq90oqoN8' && rm -rf '/tmp/tmp.WJq90oqoN8'; echo RTjy4-$?-
+RTjy4-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptrkLnZ.sh << 'EOT_rkLnZ'; echo rkLnZ-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[]' 2>/dev/null
+> EOT_rkLnZ
+rkLnZ-0-
+# _OANM=1; echo rkLnZ; bash -oe pipefail /tmp/scriptrkLnZ.sh ; echo SCRIPT_FINISHEDrkLnZ-$?-
+rkLnZ
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDrkLnZ-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# _OANM=1; aws ec2 get-console-output --latest --color=off --no-paginate --output text --instance-id i-0cbc7f33fc36543aa &> /tmp/console-end.txt; echo 0XsSh-$?-
+0XsSh-0-
+# cat > /tmp/script4HAdt.sh << 'EOT_4HAdt'; echo 4HAdt-$?-
+> du /tmp/console-end.txt | cut -f1
+> EOT_4HAdt
+4HAdt-0-
+# _OANM=1; echo 4HAdt; bash -oe pipefail /tmp/script4HAdt.sh ; echo SCRIPT_FINISHED4HAdt-$?-
+4HAdt
+68
+SCRIPT_FINISHED4HAdt-0-
+# _OANM=1; curl --form upload=@/tmp/console-end.txt --form upname=destroy-console-end.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/console-end.txt; echo tEPJ3-$?-
+OK: destroy-console-end.txt
+tEPJ3-0-
+# _OANM=1; timeout -k 5 150s aws ec2 get-console-screenshot --instance-id i-0cbc7f33fc36543aa | jq -r '.ImageData' | base64 --decode > /tmp/console.jpg; echo l06~z-$?-
+l06~z-0-
+# cat > /tmp/script1PTTm.sh << 'EOT_1PTTm'; echo 1PTTm-$?-
+> du /tmp/console.jpg | cut -f1
+> EOT_1PTTm
+1PTTm-0-
+# _OANM=1; echo 1PTTm; bash -oe pipefail /tmp/script1PTTm.sh ; echo SCRIPT_FINISHED1PTTm-$?-
+1PTTm
+24
+SCRIPT_FINISHED1PTTm-0-
+# _OANM=1; curl --form upload=@/tmp/console.jpg --form upname=destroy-console.jpg --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/console.jpg; echo GIcCd-$?-
+OK: destroy-console.jpg
+GIcCd-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptrkLnZ.sh << 'EOT_rkLnZ'; echo rkLnZ-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[]' 2>/dev/null
+> EOT_rkLnZ
+rkLnZ-0-
+# _OANM=1; echo rkLnZ; bash -oe pipefail /tmp/scriptrkLnZ.sh ; echo SCRIPT_FINISHEDrkLnZ-$?-
+rkLnZ
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDrkLnZ-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# _OANM=1; aws ec2 get-console-output --latest --color=off --no-paginate --output text --instance-id i-0cbc7f33fc36543aa &> /tmp/console.txt; echo MbMdw-$?-
+MbMdw-0-
+# cat > /tmp/scriptp99ZB.sh << 'EOT_p99ZB'; echo p99ZB-$?-
+> du /tmp/console.txt | cut -f1
+> EOT_p99ZB
+p99ZB-0-
+# _OANM=1; echo p99ZB; bash -oe pipefail /tmp/scriptp99ZB.sh ; echo SCRIPT_FINISHEDp99ZB-$?-
+p99ZB
+68
+SCRIPT_FINISHEDp99ZB-0-
+# _OANM=1; curl --form upload=@/tmp/console.txt --form upname=destroy-console.txt --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/console.txt; echo M2eY9-$?-
+OK: destroy-console.txt
+M2eY9-0-
+# _OANM=1; timeout -k 5 150s aws ec2 get-console-screenshot --instance-id i-0cbc7f33fc36543aa | jq -r '.ImageData' | base64 --decode > /tmp/console.jpg; echo l06~z-$?-
+l06~z-0-
+# cat > /tmp/script1PTTm.sh << 'EOT_1PTTm'; echo 1PTTm-$?-
+> du /tmp/console.jpg | cut -f1
+> EOT_1PTTm
+1PTTm-0-
+# _OANM=1; echo 1PTTm; bash -oe pipefail /tmp/script1PTTm.sh ; echo SCRIPT_FINISHED1PTTm-$?-
+1PTTm
+24
+SCRIPT_FINISHED1PTTm-0-
+# _OANM=1; curl --form upload=@/tmp/console.jpg --form upname=destroy-console.jpg --max-time 90 http://10.0.2.2:20143/bD5RtbGvHqWbKsji/uploadlog/console.jpg; echo GIcCd-$?-
+OK: destroy-console.jpg
+GIcCd-0-
+# 
+# ~.
+bash: ~.: command not found
+# cat > /tmp/scriptb0K2R.sh << 'EOT_b0K2R'; echo b0K2R-$?-
+> hostname
+> EOT_b0K2R
+b0K2R-0-
+# _OANM=1; echo b0K2R; bash -oe pipefail /tmp/scriptb0K2R.sh ; echo SCRIPT_FINISHEDb0K2R-$?-
+b0K2R
+install
+SCRIPT_FINISHEDb0K2R-0-
+# _OANM=1; true; echo p5~T5-$?-
+p5~T5-0-
+# _OANM=1; cd /root/terraform; echo rwUaV-$?-
+rwUaV-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptC0_rw.sh << 'EOT_C0_rw'; echo C0_rw-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[0]' 2>/dev/null
+> EOT_C0_rw
+C0_rw-0-
+# _OANM=1; echo C0_rw; bash -oe pipefail /tmp/scriptC0_rw.sh ; echo SCRIPT_FINISHEDC0_rw-$?-
+C0_rw
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDC0_rw-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# _OANM=1; cd /root/terraform; echo 205lT-$?-
+205lT-0-
+# cat > /tmp/scriptrkLnZ.sh << 'EOT_rkLnZ'; echo rkLnZ-$?-
+> tofu output -no-color -json | jq -Mr '.vm_name.value[]' 2>/dev/null
+> EOT_rkLnZ
+rkLnZ-0-
+# _OANM=1; echo rkLnZ; bash -oe pipefail /tmp/scriptrkLnZ.sh ; echo SCRIPT_FINISHEDrkLnZ-$?-
+rkLnZ
+i-0cbc7f33fc36543aa
+SCRIPT_FINISHEDrkLnZ-0-
+# _OANM=1; cd -; echo jEs49-$?-
+/root/terraform
+jEs49-0-
+# cat > /tmp/scriptb8LYC.sh << 'EOT_b8LYC'; echo b8LYC-$?-
+> aws ec2 describe-instances --filter Name=instance-id,Values=i-0cbc7f33fc36543aa --region eu-west-1 | jq -r '.Reservations[0].Instances[0].PublicIpAddress'
+> EOT_b8LYC
+b8LYC-0-
+# _OANM=1; echo b8LYC; bash -oe pipefail /tmp/scriptb8LYC.sh ; echo SCRIPT_FINISHEDb8LYC-$?-
+b8LYC
+79.125.77.71
+SCRIPT_FINISHEDb8LYC-0-
+# _OANM=1; timeout -k 15 1800 tofu destroy -no-color -auto-approve -lock=false -var 'region=eu-west-1' -var 'ssh_public_key=~/.ssh/id_ed25519.pub' ; echo fD6p5-$?-
+random_id.service[0]: Refreshing state... [id=jYN8oCaXQ7w]
+data.aws_iam_instance_profile.ec2_cloudwatch: Reading...
+aws_key_pair.openqa-keypair: Refreshing state... [id=openqa-8d837ca0269743bc]
+data.aws_iam_instance_profile.ec2_cloudwatch: Read complete after 0s [id=AIPASAOTS7MDL5NADIS2H]
+aws_instance.openqa[0]: Refreshing state... [id=i-0cbc7f33fc36543aa]
+
+OpenTofu used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+OpenTofu will perform the following actions:
+
+  # aws_instance.openqa[0] will be destroyed
+  - resource "aws_instance" "openqa" {
+      - ami                                  = "ami-0b1ac2e18494711be" -> null
+      - arn                                  = "arn:aws:ec2:eu-west-1:138419567366:instance/i-0cbc7f33fc36543aa" -> null
+      - associate_public_ip_address          = true -> null
+      - availability_zone                    = "eu-west-1c" -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - force_destroy                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - iam_instance_profile                 = "OpenQAEC2CloudWatchLogsRole" -> null
+      - id                                   = "i-0cbc7f33fc36543aa" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3a.large" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - key_name                             = "openqa-8d837ca0269743bc" -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-06e966c988858e529" -> null
+      - private_dns                          = "ip-10-11-10-53.eu-west-1.compute.internal" -> null
+      - private_ip                           = "10.11.10.53" -> null
+      - public_dns                           = "ec2-79-125-77-71.eu-west-1.compute.amazonaws.com" -> null
+      - public_ip                            = "79.125.77.71" -> null
+      - region                               = "eu-west-1" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-054eb825a6d38f9d2" -> null
+      - tags                                 = {
+          - "custodian_ttl"       = "2026-12-24T23:19:57Z"
+          - "openqa_created_by"   = "openqa-suse-de"
+          - "openqa_created_date" = "2026-12-24T21:21:30Z"
+          - "openqa_created_id"   = "8d837ca0269743bc"
+          - "openqa_ttl"          = "7500"
+          - "openqa_var_job_id"   = "26468058"
+          - "openqa_var_name"     = "26468058-sle-16.1-EC2-BYOS-x86_64-Build1046-publiccloud_extratests@ec2_t3a.large"
+          - "openqa_var_server"   = "openqa.suse.de"
+        } -> null
+      - tags_all                             = {
+          - "custodian_ttl"       = "2026-12-24T23:19:57Z"
+          - "openqa_created_by"   = "openqa-suse-de"
+          - "openqa_created_date" = "2026-12-24T21:21:30Z"
+          - "openqa_created_id"   = "8d837ca0269743bc"
+          - "openqa_ttl"          = "7500"
+          - "openqa_var_job_id"   = "26468058"
+          - "openqa_var_name"     = "26468058-sle-16.1-EC2-BYOS-x86_64-Build1046-publiccloud_extratests@ec2_t3a.large"
+          - "openqa_var_server"   = "openqa.suse.de"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [
+          - "sg-034e70c9830127739",
+        ] -> null
+
+      - capacity_reservation_specification {
+          - capacity_reservation_preference = "open" -> null
+        }
+
+      - cpu_options {
+          - core_count       = 1 -> null
+          - threads_per_core = 2 -> null
+        }
+
+      - credit_specification {
+          - cpu_credits = "unlimited" -> null
+        }
+
+      - enclave_options {
+          - enabled = false -> null
+        }
+
+      - maintenance_options {
+          - auto_recovery = "default" -> null
+        }
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 1 -> null
+          - http_tokens                 = "optional" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - primary_network_interface {
+          - delete_on_termination = true -> null
+          - network_interface_id  = "eni-06e966c988858e529" -> null
+        }
+
+      - private_dns_name_options {
+          - enable_resource_name_dns_a_record    = false -> null
+          - enable_resource_name_dns_aaaa_record = false -> null
+          - hostname_type                        = "ip-name" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/sda1" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {} -> null
+          - tags_all              = {} -> null
+          - throughput            = 125 -> null
+          - volume_id             = "vol-0f3b7cbab857831d8" -> null
+          - volume_size           = 20 -> null
+          - volume_type           = "gp3" -> null
+        }
+
+      - timeouts {
+          - create = "1740s" -> null
+        }
+    }
+
+  # aws_key_pair.openqa-keypair will be destroyed
+  - resource "aws_key_pair" "openqa-keypair" {
+      - arn         = "arn:aws:ec2:eu-west-1:138419567366:key-pair/openqa-8d837ca0269743bc" -> null
+      - fingerprint = "Zi/ntggIaNzs/3fThw/N9hjBSigX5W8Ie1/LiiT/v70=" -> null
+      - id          = "openqa-8d837ca0269743bc" -> null
+      - key_name    = "openqa-8d837ca0269743bc" -> null
+      - key_pair_id = "key-0c9feb6c9e6c42c29" -> null
+      - key_type    = "ed25519" -> null
+      - public_key  = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICyJcD1KMBRLyzFxrp5w9aity1aFF1xZXmZrs0Xxk193" -> null
+      - region      = "eu-west-1" -> null
+      - tags        = {} -> null
+      - tags_all    = {} -> null
+    }
+
+  # random_id.service[0] will be destroyed
+  - resource "random_id" "service" {
+      - b64_std     = "jYN8oCaXQ7w=" -> null
+      - b64_url     = "jYN8oCaXQ7w" -> null
+      - byte_length = 8 -> null
+      - dec         = "10197131008580993980" -> null
+      - hex         = "8d837ca0269743bc" -> null
+      - id          = "jYN8oCaXQ7w" -> null
+      - keepers     = {
+          - "name" = "openqa-suse-de"
+        } -> null
+    }
+
+Plan: 0 to add, 0 to change, 3 to destroy.
+
+Changes to Outputs:
+  - public_ip = [
+      - "79.125.77.71",
+    ] -> null
+  - vm_name   = [
+      - "i-0cbc7f33fc36543aa",
+    ] -> null
+aws_instance.openqa[0]: Destroying... [id=i-0cbc7f33fc36543aa]
+aws_instance.openqa[0]: Still destroying... [id=i-0cbc7f33fc36543aa, 10s elapsed]
+aws_instance.openqa[0]: Destruction complete after 14s
+aws_key_pair.openqa-keypair: Destroying... [id=openqa-8d837ca0269743bc]
+aws_key_pair.openqa-keypair: Destruction complete after 0s
+random_id.service[0]: Destroying... [id=jYN8oCaXQ7w]
+random_id.service[0]: Destruction complete after 0s
+
+Destroy complete! Resources: 3 destroyed.
+fD6p5-0-
+# _OANM=1; cd; echo SYy2c-$?-
+SYy2c-0-
+# _OANM=1; aws ec2 delete-key-pair --key-name ~/.ssh/id_ed25519; echo iDHos-$?-
+{
+    "Return": true
+}
+iDHos-0-
+# 
